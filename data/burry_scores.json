@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-28 02:36 UTC",
-  "updated_kst": "2026-11-28 11:36 KST",
+  "updated_at": "2026-11-29 01:14 UTC",
+  "updated_kst": "2026-11-29 10:14 KST",
   "total_screened": 1950,
-  "burry_zone_count": 14,
+  "burry_zone_count": 13,
   "watchlist_count": 210,
   "failed_count": 0,
   "scoring_note": "120점 만점 / Burry Zone 75점+ / Watchlist 55~74점",
@@ -33,7 +33,7 @@
         "fcf_score": 15,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 0.8,
+        "shareholder_turnover": 0.9,
         "turnover_score": 0
       }
     },
@@ -123,36 +123,6 @@
       }
     },
     {
-      "ticker": "MPT",
-      "name": "MEDICAL PROPERTIES TRUST REIT INC",
-      "sector": "Real Estate",
-      "score": 78,
-      "price": 1.85,
-      "market_cap": 1089464960,
-      "details": {
-        "pb_ratio": 0.24,
-        "pb_score": 30,
-        "drop_from_high_pct": -71.4,
-        "drop_score": 20,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-09-30",
-            "yoy_growth_pct": 11.4
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": 3.0,
-        "analyst_score": 8,
-        "fcf": 735235648,
-        "fcf_score": 15,
-        "debt_to_equity": 200.3,
-        "de_score": 0,
-        "shareholder_turnover": 2.3,
-        "turnover_score": 0
-      }
-    },
-    {
       "ticker": "CCOI",
       "name": "COGENT COMMUNICATIONS HOLDINGS INC",
       "sector": "Communication",
@@ -228,7 +198,7 @@
         "fcf_score": 15,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 3.1,
+        "shareholder_turnover": 3.2,
         "turnover_score": 3
       }
     },
@@ -258,7 +228,7 @@
         "fcf_score": 15,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 7.0,
+        "shareholder_turnover": 6.9,
         "turnover_score": 6
       }
     },
@@ -435,31 +405,6 @@
         "de_score": 6,
         "shareholder_turnover": 3.9,
         "turnover_score": 3
-      }
-    },
-    {
-      "ticker": "LUMN",
-      "name": "LUMEN TECHNOLOGIES INC",
-      "sector": "Communication",
-      "score": 73,
-      "price": 3.79,
-      "market_cap": 3907651840,
-      "details": {
-        "pb_ratio": -2.27,
-        "pb_score": 30,
-        "drop_from_high_pct": -66.5,
-        "drop_score": 20,
-        "revenue_growth_quarters": 0,
-        "revenue_growth_detail": [],
-        "revenue_score": 0,
-        "analyst_mean": 3.0,
-        "analyst_score": 8,
-        "fcf": 2263624960,
-        "fcf_score": 15,
-        "debt_to_equity": null,
-        "de_score": 0,
-        "shareholder_turnover": 1.0,
-        "turnover_score": 0
       }
     },
     {
@@ -688,7 +633,7 @@
         "fcf_score": 15,
         "debt_to_equity": 127.9,
         "de_score": 3,
-        "shareholder_turnover": 1.8,
+        "shareholder_turnover": 1.7,
         "turnover_score": 0
       }
     },
@@ -832,7 +777,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.6,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 288815392,
         "fcf_score": 15,
@@ -868,7 +813,7 @@
         "fcf_score": 15,
         "debt_to_equity": 50.4,
         "de_score": 6,
-        "shareholder_turnover": 1.4,
+        "shareholder_turnover": 1.3,
         "turnover_score": 0
       }
     },
@@ -928,7 +873,7 @@
         "fcf_score": 15,
         "debt_to_equity": 34.2,
         "de_score": 6,
-        "shareholder_turnover": 1.0,
+        "shareholder_turnover": 0.9,
         "turnover_score": 0
       }
     },
@@ -938,7 +883,7 @@
       "sector": "Information Technology",
       "score": 71,
       "price": 18.99,
-      "market_cap": 455608000,
+      "market_cap": 455308800,
       "details": {
         "pb_ratio": 0.78,
         "pb_score": 30,
@@ -1007,7 +952,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.6,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 49640248,
         "fcf_score": 15,
@@ -1153,6 +1098,36 @@
       }
     },
     {
+      "ticker": "MPT",
+      "name": "MEDICAL PROPERTIES TRUST REIT INC",
+      "sector": "Real Estate",
+      "score": 70,
+      "price": 1.85,
+      "market_cap": 1089464960,
+      "details": {
+        "pb_ratio": 0.24,
+        "pb_score": 30,
+        "drop_from_high_pct": -71.4,
+        "drop_score": 20,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-09-30",
+            "yoy_growth_pct": 11.4
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": null,
+        "analyst_score": 0,
+        "fcf": 735235648,
+        "fcf_score": 15,
+        "debt_to_equity": 200.3,
+        "de_score": 0,
+        "shareholder_turnover": 2.3,
+        "turnover_score": 0
+      }
+    },
+    {
       "ticker": "GT",
       "name": "GOODYEAR TIRE & RUBBER",
       "sector": "Consumer Discretionary",
@@ -1203,7 +1178,7 @@
         "fcf_score": 15,
         "debt_to_equity": 27.4,
         "de_score": 10,
-        "shareholder_turnover": 1.8,
+        "shareholder_turnover": 1.7,
         "turnover_score": 0
       }
     },
@@ -1247,7 +1222,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.0,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 60228624,
         "fcf_score": 15,
@@ -1343,7 +1318,7 @@
         "fcf_score": 15,
         "debt_to_equity": 213.3,
         "de_score": 0,
-        "shareholder_turnover": 1.7,
+        "shareholder_turnover": 1.6,
         "turnover_score": 0
       }
     },
@@ -1357,7 +1332,7 @@
       "details": {
         "pb_ratio": 0.72,
         "pb_score": 30,
-        "drop_from_high_pct": -54.4,
+        "drop_from_high_pct": -54.1,
         "drop_score": 15,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -1393,7 +1368,7 @@
         "fcf_score": 15,
         "debt_to_equity": 2.3,
         "de_score": 10,
-        "shareholder_turnover": 0.5,
+        "shareholder_turnover": 0.6,
         "turnover_score": 0
       }
     },
@@ -1617,7 +1592,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.19,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 125532496,
         "fcf_score": 15,
@@ -1923,7 +1898,7 @@
         "fcf_score": 15,
         "debt_to_equity": 30.9,
         "de_score": 6,
-        "shareholder_turnover": 1.7,
+        "shareholder_turnover": 1.6,
         "turnover_score": 0
       }
     },
@@ -1953,7 +1928,7 @@
         "fcf_score": 15,
         "debt_to_equity": 4.8,
         "de_score": 10,
-        "shareholder_turnover": 1.8,
+        "shareholder_turnover": 1.9,
         "turnover_score": 0
       }
     },
@@ -2128,6 +2103,31 @@
       }
     },
     {
+      "ticker": "LUMN",
+      "name": "LUMEN TECHNOLOGIES INC",
+      "sector": "Communication",
+      "score": 65,
+      "price": 3.79,
+      "market_cap": 3907651840,
+      "details": {
+        "pb_ratio": -2.27,
+        "pb_score": 30,
+        "drop_from_high_pct": -66.5,
+        "drop_score": 20,
+        "revenue_growth_quarters": 0,
+        "revenue_growth_detail": [],
+        "revenue_score": 0,
+        "analyst_mean": null,
+        "analyst_score": 0,
+        "fcf": 2263624960,
+        "fcf_score": 15,
+        "debt_to_equity": null,
+        "de_score": 0,
+        "shareholder_turnover": 1.0,
+        "turnover_score": 0
+      }
+    },
+    {
       "ticker": "GTX",
       "name": "GARRETT MOTION",
       "sector": "Consumer Discretionary",
@@ -2239,7 +2239,7 @@
         "revenue_score": 5,
         "analyst_mean": null,
         "analyst_score": 0,
-        "fcf": 63617376,
+        "fcf": 56828000,
         "fcf_score": 15,
         "debt_to_equity": 0.8,
         "de_score": 10,
@@ -2273,7 +2273,7 @@
         "fcf_score": 15,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 1.6,
+        "shareholder_turnover": 1.5,
         "turnover_score": 0
       }
     },
@@ -2577,7 +2577,7 @@
       "details": {
         "pb_ratio": 0.49,
         "pb_score": 30,
-        "drop_from_high_pct": -89.3,
+        "drop_from_high_pct": -89.2,
         "drop_score": 20,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -2588,7 +2588,7 @@
         "fcf_score": 15,
         "debt_to_equity": 155.4,
         "de_score": 0,
-        "shareholder_turnover": 2.3,
+        "shareholder_turnover": 2.2,
         "turnover_score": 0
       }
     },
@@ -2938,7 +2938,7 @@
         "fcf_score": 15,
         "debt_to_equity": 71.1,
         "de_score": 6,
-        "shareholder_turnover": 3.0,
+        "shareholder_turnover": 2.9,
         "turnover_score": 0
       }
     },
@@ -3098,7 +3098,7 @@
         "fcf_score": 15,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 4.0,
+        "shareholder_turnover": 3.9,
         "turnover_score": 3
       }
     },
@@ -3137,7 +3137,7 @@
       "details": {
         "pb_ratio": 0.31,
         "pb_score": 30,
-        "drop_from_high_pct": -43.7,
+        "drop_from_high_pct": -42.9,
         "drop_score": 15,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -3223,7 +3223,7 @@
         "fcf_score": 15,
         "debt_to_equity": 124.3,
         "de_score": 3,
-        "shareholder_turnover": 1.6,
+        "shareholder_turnover": 1.7,
         "turnover_score": 0
       }
     },
@@ -3233,7 +3233,7 @@
       "sector": "Industrials",
       "score": 63,
       "price": 17.86,
-      "market_cap": 434024640,
+      "market_cap": 435105344,
       "details": {
         "pb_ratio": 0.62,
         "pb_score": 30,
@@ -3278,7 +3278,7 @@
         "fcf_score": 15,
         "debt_to_equity": 163.7,
         "de_score": 0,
-        "shareholder_turnover": 3.3,
+        "shareholder_turnover": 3.2,
         "turnover_score": 3
       }
     },
@@ -3363,7 +3363,7 @@
         "fcf_score": 15,
         "debt_to_equity": 21.5,
         "de_score": 10,
-        "shareholder_turnover": 3.3,
+        "shareholder_turnover": 3.2,
         "turnover_score": 3
       }
     },
@@ -3513,7 +3513,7 @@
         "fcf_score": 15,
         "debt_to_equity": 73.2,
         "de_score": 6,
-        "shareholder_turnover": 1.0,
+        "shareholder_turnover": 0.9,
         "turnover_score": 0
       }
     },
@@ -3538,7 +3538,7 @@
         "fcf_score": 0,
         "debt_to_equity": 207.7,
         "de_score": 0,
-        "shareholder_turnover": 3.8,
+        "shareholder_turnover": 3.7,
         "turnover_score": 3
       }
     },
@@ -3663,6 +3663,36 @@
       }
     },
     {
+      "ticker": "DIN",
+      "name": "DINE BRANDS GLOBAL INC",
+      "sector": "Consumer Discretionary",
+      "score": 61,
+      "price": 36.64,
+      "market_cap": 450490624,
+      "details": {
+        "pb_ratio": -1.55,
+        "pb_score": 30,
+        "drop_from_high_pct": -7.7,
+        "drop_score": 0,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-09-30",
+            "yoy_growth_pct": 25.6
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": 3.0,
+        "analyst_score": 8,
+        "fcf": 25524500,
+        "fcf_score": 15,
+        "debt_to_equity": null,
+        "de_score": 0,
+        "shareholder_turnover": 3.0,
+        "turnover_score": 3
+      }
+    },
+    {
       "ticker": "BXC",
       "name": "BLUELINX HOLDINGS INC",
       "sector": "Industrials",
@@ -3748,7 +3778,7 @@
         "fcf_score": 15,
         "debt_to_equity": 90.1,
         "de_score": 3,
-        "shareholder_turnover": 0.6,
+        "shareholder_turnover": 0.5,
         "turnover_score": 0
       }
     },
@@ -4102,7 +4132,7 @@
       "details": {
         "pb_ratio": 0.66,
         "pb_score": 30,
-        "drop_from_high_pct": -22.2,
+        "drop_from_high_pct": -20.1,
         "drop_score": 0,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -4182,7 +4212,7 @@
       "details": {
         "pb_ratio": 1.09,
         "pb_score": 20,
-        "drop_from_high_pct": -50.2,
+        "drop_from_high_pct": -49.1,
         "drop_score": 15,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -4243,7 +4273,7 @@
         "fcf_score": 15,
         "debt_to_equity": 59.4,
         "de_score": 6,
-        "shareholder_turnover": 2.9,
+        "shareholder_turnover": 3.0,
         "turnover_score": 0
       }
     },
@@ -4648,7 +4678,7 @@
       "sector": "Information Technology",
       "score": 58,
       "price": 33.3,
-      "market_cap": 2421153536,
+      "market_cap": 2366550528,
       "details": {
         "pb_ratio": 1.45,
         "pb_score": 20,
@@ -4789,36 +4819,6 @@
         "debt_to_equity": 21.2,
         "de_score": 10,
         "shareholder_turnover": 0.9,
-        "turnover_score": 0
-      }
-    },
-    {
-      "ticker": "ACT",
-      "name": "ENACT HOLDINGS INC",
-      "sector": "Financials",
-      "score": 58,
-      "price": 45.17,
-      "market_cap": 6072735744,
-      "details": {
-        "pb_ratio": 1.18,
-        "pb_score": 20,
-        "drop_from_high_pct": -10.7,
-        "drop_score": 0,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-09-30",
-            "yoy_growth_pct": 0.5
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": 3.33,
-        "analyst_score": 8,
-        "fcf": 529592512,
-        "fcf_score": 15,
-        "debt_to_equity": 14.3,
-        "de_score": 10,
-        "shareholder_turnover": 1.1,
         "turnover_score": 0
       }
     },
@@ -5033,31 +5033,6 @@
       }
     },
     {
-      "ticker": "NRDS",
-      "name": "NERDWALLET INC CLASS A",
-      "sector": "Financials",
-      "score": 58,
-      "price": 8.21,
-      "market_cap": 520487488,
-      "details": {
-        "pb_ratio": 1.52,
-        "pb_score": 10,
-        "drop_from_high_pct": -49.4,
-        "drop_score": 15,
-        "revenue_growth_quarters": 0,
-        "revenue_growth_detail": [],
-        "revenue_score": 0,
-        "analyst_mean": 3.0,
-        "analyst_score": 8,
-        "fcf": 110600000,
-        "fcf_score": 15,
-        "debt_to_equity": 3.0,
-        "de_score": 10,
-        "shareholder_turnover": 1.8,
-        "turnover_score": 0
-      }
-    },
-    {
       "ticker": "VICI",
       "name": "VICI PPTYS INC",
       "sector": "Real Estate",
@@ -5228,7 +5203,7 @@
         "fcf_score": 15,
         "debt_to_equity": 31.5,
         "de_score": 6,
-        "shareholder_turnover": 0.7,
+        "shareholder_turnover": 0.6,
         "turnover_score": 0
       }
     },
@@ -5272,7 +5247,7 @@
       "details": {
         "pb_ratio": 0.75,
         "pb_score": 30,
-        "drop_from_high_pct": -1.6,
+        "drop_from_high_pct": -1.7,
         "drop_score": 0,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -5283,7 +5258,7 @@
         "fcf_score": 15,
         "debt_to_equity": 144.8,
         "de_score": 3,
-        "shareholder_turnover": 2.5,
+        "shareholder_turnover": 2.4,
         "turnover_score": 0
       }
     },
@@ -5522,7 +5497,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.0,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 6033250,
         "fcf_score": 15,
@@ -5613,7 +5588,7 @@
         "fcf_score": 0,
         "debt_to_equity": 37.8,
         "de_score": 6,
-        "shareholder_turnover": 1.1,
+        "shareholder_turnover": 1.0,
         "turnover_score": 0
       }
     },
@@ -5933,7 +5908,7 @@
         "fcf_score": 15,
         "debt_to_equity": 26.0,
         "de_score": 10,
-        "shareholder_turnover": 1.8,
+        "shareholder_turnover": 1.7,
         "turnover_score": 0
       }
     },
@@ -5957,7 +5932,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.0,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 450568512,
         "fcf_score": 15,
@@ -6083,7 +6058,7 @@
         "fcf_score": 15,
         "debt_to_equity": 9.9,
         "de_score": 10,
-        "shareholder_turnover": 0.8,
+        "shareholder_turnover": 0.7,
         "turnover_score": 0
       }
     },
@@ -6538,7 +6513,7 @@
         "fcf_score": 15,
         "debt_to_equity": 39.0,
         "de_score": 6,
-        "shareholder_turnover": 0.8,
+        "shareholder_turnover": 0.7,
         "turnover_score": 0
       }
     },
@@ -6693,36 +6668,6 @@
       }
     },
     {
-      "ticker": "WAY",
-      "name": "WAYSTAR HOLDING CORP",
-      "sector": "Health Care",
-      "score": 54,
-      "price": 27.96,
-      "market_cap": 5379270656,
-      "details": {
-        "pb_ratio": 1.33,
-        "pb_score": 20,
-        "drop_from_high_pct": -25.5,
-        "drop_score": 8,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-09-30",
-            "yoy_growth_pct": 16.5
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": 1.35,
-        "analyst_score": 0,
-        "fcf": 350879872,
-        "fcf_score": 15,
-        "debt_to_equity": 36.7,
-        "de_score": 6,
-        "shareholder_turnover": 0.9,
-        "turnover_score": 0
-      }
-    },
-    {
       "ticker": "NEOG",
       "name": "NEOGEN CORP",
       "sector": "Health Care",
@@ -6838,7 +6783,7 @@
         "fcf_score": 15,
         "debt_to_equity": 70.6,
         "de_score": 6,
-        "shareholder_turnover": 1.7,
+        "shareholder_turnover": 1.6,
         "turnover_score": 0
       }
     },
@@ -6862,7 +6807,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.5,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 51074124,
         "fcf_score": 15,
@@ -6928,7 +6873,7 @@
         "fcf_score": 15,
         "debt_to_equity": 38.4,
         "de_score": 6,
-        "shareholder_turnover": 1.1,
+        "shareholder_turnover": 1.0,
         "turnover_score": 0
       }
     },
@@ -7142,7 +7087,7 @@
       "details": {
         "pb_ratio": 0.8,
         "pb_score": 30,
-        "drop_from_high_pct": -17.3,
+        "drop_from_high_pct": -16.9,
         "drop_score": 0,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -7257,7 +7202,7 @@
       "details": {
         "pb_ratio": -3.55,
         "pb_score": 30,
-        "drop_from_high_pct": -0.9,
+        "drop_from_high_pct": -1.0,
         "drop_score": 0,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -7643,36 +7588,6 @@
       }
     },
     {
-      "ticker": "DIN",
-      "name": "DINE BRANDS GLOBAL INC",
-      "sector": "Consumer Discretionary",
-      "score": 53,
-      "price": 36.64,
-      "market_cap": 450490624,
-      "details": {
-        "pb_ratio": -1.55,
-        "pb_score": 30,
-        "drop_from_high_pct": -7.7,
-        "drop_score": 0,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-09-30",
-            "yoy_growth_pct": 25.6
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": null,
-        "analyst_score": 0,
-        "fcf": 25524500,
-        "fcf_score": 15,
-        "debt_to_equity": null,
-        "de_score": 0,
-        "shareholder_turnover": 3.1,
-        "turnover_score": 3
-      }
-    },
-    {
       "ticker": "SD",
       "name": "SANDRIDGE ENERGY INC",
       "sector": "Energy",
@@ -7747,7 +7662,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 1.5,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 8873750,
         "fcf_score": 15,
@@ -7777,7 +7692,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 1.0,
         "analyst_score": 0,
         "fcf": -34136376,
         "fcf_score": 0,
@@ -7932,7 +7847,7 @@
       "details": {
         "pb_ratio": 1.06,
         "pb_score": 20,
-        "drop_from_high_pct": -52.0,
+        "drop_from_high_pct": -50.0,
         "drop_score": 15,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -8193,7 +8108,7 @@
         "fcf_score": 15,
         "debt_to_equity": 100.9,
         "de_score": 3,
-        "shareholder_turnover": 0.9,
+        "shareholder_turnover": 0.8,
         "turnover_score": 0
       }
     },
@@ -8487,7 +8402,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 2.67,
         "analyst_score": 0,
         "fcf": 34069000,
         "fcf_score": 15,
@@ -8697,7 +8612,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.45,
+        "analyst_mean": 2.6,
         "analyst_score": 0,
         "fcf": 7057249792,
         "fcf_score": 15,
@@ -9597,7 +9512,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.44,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 888424384,
         "fcf_score": 15,
@@ -9718,7 +9633,7 @@
         "fcf_score": 15,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 2.2,
+        "shareholder_turnover": 2.1,
         "turnover_score": 0
       }
     },
@@ -9838,7 +9753,7 @@
         "fcf_score": 15,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 2.6,
+        "shareholder_turnover": 2.4,
         "turnover_score": 0
       }
     },
@@ -9908,7 +9823,7 @@
       "sector": "Industrials",
       "score": 50,
       "price": 32.64,
-      "market_cap": 1122249728,
+      "market_cap": 1123230208,
       "details": {
         "pb_ratio": 6.36,
         "pb_score": 0,
@@ -10053,12 +9968,42 @@
       }
     },
     {
+      "ticker": "ACT",
+      "name": "ENACT HOLDINGS INC",
+      "sector": "Financials",
+      "score": 50,
+      "price": 45.17,
+      "market_cap": 6072735744,
+      "details": {
+        "pb_ratio": 1.18,
+        "pb_score": 20,
+        "drop_from_high_pct": -10.7,
+        "drop_score": 0,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-09-30",
+            "yoy_growth_pct": 0.5
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": null,
+        "analyst_score": 0,
+        "fcf": 529592512,
+        "fcf_score": 15,
+        "debt_to_equity": 14.3,
+        "de_score": 10,
+        "shareholder_turnover": 1.1,
+        "turnover_score": 0
+      }
+    },
+    {
       "ticker": "AIP",
       "name": "ARTERIS INC",
       "sector": "Information Technology",
       "score": 50,
       "price": 17.93,
-      "market_cap": 890355264,
+      "market_cap": 891749696,
       "details": {
         "pb_ratio": 13.52,
         "pb_score": 0,
@@ -10528,7 +10473,7 @@
         "fcf_score": 15,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 1.0,
+        "shareholder_turnover": 1.1,
         "turnover_score": 0
       }
     },
@@ -10662,7 +10607,7 @@
       "details": {
         "pb_ratio": 1.75,
         "pb_score": 10,
-        "drop_from_high_pct": -75.2,
+        "drop_from_high_pct": -74.8,
         "drop_score": 20,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -10833,6 +10778,31 @@
       }
     },
     {
+      "ticker": "NRDS",
+      "name": "NERDWALLET INC CLASS A",
+      "sector": "Financials",
+      "score": 50,
+      "price": 8.21,
+      "market_cap": 520487488,
+      "details": {
+        "pb_ratio": 1.52,
+        "pb_score": 10,
+        "drop_from_high_pct": -49.4,
+        "drop_score": 15,
+        "revenue_growth_quarters": 0,
+        "revenue_growth_detail": [],
+        "revenue_score": 0,
+        "analyst_mean": null,
+        "analyst_score": 0,
+        "fcf": 110600000,
+        "fcf_score": 15,
+        "debt_to_equity": 3.0,
+        "de_score": 10,
+        "shareholder_turnover": 1.8,
+        "turnover_score": 0
+      }
+    },
+    {
       "ticker": "NLOP",
       "name": "NET LEASE OFFICE PROPERTIES",
       "sector": "Real Estate",
@@ -10842,7 +10812,7 @@
       "details": {
         "pb_ratio": 0.64,
         "pb_score": 30,
-        "drop_from_high_pct": -76.3,
+        "drop_from_high_pct": -76.1,
         "drop_score": 20,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -11238,7 +11208,7 @@
         "fcf_score": 15,
         "debt_to_equity": 0.4,
         "de_score": 10,
-        "shareholder_turnover": 3.6,
+        "shareholder_turnover": 3.5,
         "turnover_score": 3
       }
     },
@@ -11338,7 +11308,7 @@
       "sector": "Information Technology",
       "score": 48,
       "price": 79.77,
-      "market_cap": 3673544192,
+      "market_cap": 3645513216,
       "details": {
         "pb_ratio": 1.87,
         "pb_score": 10,
@@ -11358,7 +11328,7 @@
         "fcf_score": 15,
         "debt_to_equity": 23.3,
         "de_score": 10,
-        "shareholder_turnover": 0.8,
+        "shareholder_turnover": 0.7,
         "turnover_score": 0
       }
     },
@@ -11813,7 +11783,7 @@
         "fcf_score": 15,
         "debt_to_equity": 5.2,
         "de_score": 10,
-        "shareholder_turnover": 1.3,
+        "shareholder_turnover": 1.2,
         "turnover_score": 0
       }
     },
@@ -11837,7 +11807,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 1.0,
         "analyst_score": 0,
         "fcf": 2200500,
         "fcf_score": 15,
@@ -12020,7 +11990,7 @@
       "price": 271.94,
       "market_cap": 71647854592,
       "details": {
-        "pb_ratio": 3.84,
+        "pb_ratio": 3.95,
         "pb_score": 0,
         "drop_from_high_pct": -60.1,
         "drop_score": 20,
@@ -12032,7 +12002,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.09,
+        "analyst_mean": 2.14,
         "analyst_score": 0,
         "fcf": 6919499776,
         "fcf_score": 15,
@@ -12122,7 +12092,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 1.31,
         "analyst_score": 0,
         "fcf": 986000000,
         "fcf_score": 15,
@@ -12212,7 +12182,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.52,
+        "analyst_mean": 1.54,
         "analyst_score": 0,
         "fcf": 901500032,
         "fcf_score": 15,
@@ -12352,7 +12322,7 @@
       "details": {
         "pb_ratio": 1.46,
         "pb_score": 20,
-        "drop_from_high_pct": -21.6,
+        "drop_from_high_pct": -21.4,
         "drop_score": 0,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -12788,6 +12758,36 @@
       }
     },
     {
+      "ticker": "WAY",
+      "name": "WAYSTAR HOLDING CORP",
+      "sector": "Health Care",
+      "score": 46,
+      "price": 27.96,
+      "market_cap": 5379270656,
+      "details": {
+        "pb_ratio": 1.33,
+        "pb_score": 20,
+        "drop_from_high_pct": -24.1,
+        "drop_score": 0,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-09-30",
+            "yoy_growth_pct": 16.5
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": 1.35,
+        "analyst_score": 0,
+        "fcf": 350879872,
+        "fcf_score": 15,
+        "debt_to_equity": 36.7,
+        "de_score": 6,
+        "shareholder_turnover": 0.9,
+        "turnover_score": 0
+      }
+    },
+    {
       "ticker": "NTST",
       "name": "NETSTREIT CORP",
       "sector": "Real Estate",
@@ -13138,7 +13138,7 @@
         "fcf_score": 15,
         "debt_to_equity": 78.9,
         "de_score": 6,
-        "shareholder_turnover": 2.8,
+        "shareholder_turnover": 2.6,
         "turnover_score": 0
       }
     },
@@ -13887,7 +13887,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.55,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 160899872,
         "fcf_score": 15,
@@ -13977,7 +13977,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.68,
+        "analyst_mean": 2.74,
         "analyst_score": 0,
         "fcf": 652478976,
         "fcf_score": 15,
@@ -14117,7 +14117,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.86,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 509074624,
         "fcf_score": 15,
@@ -14172,7 +14172,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.4,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 40496624,
         "fcf_score": 15,
@@ -14208,7 +14208,7 @@
         "fcf_score": 15,
         "debt_to_equity": 26.7,
         "de_score": 10,
-        "shareholder_turnover": 0.8,
+        "shareholder_turnover": 0.7,
         "turnover_score": 0
       }
     },
@@ -14238,7 +14238,7 @@
         "fcf_score": 15,
         "debt_to_equity": 22.2,
         "de_score": 10,
-        "shareholder_turnover": 2.1,
+        "shareholder_turnover": 2.0,
         "turnover_score": 0
       }
     },
@@ -15268,7 +15268,7 @@
         "fcf_score": 15,
         "debt_to_equity": 4.1,
         "de_score": 10,
-        "shareholder_turnover": 5.9,
+        "shareholder_turnover": 5.8,
         "turnover_score": 6
       }
     },
@@ -15293,7 +15293,7 @@
         "fcf_score": 15,
         "debt_to_equity": 43.0,
         "de_score": 6,
-        "shareholder_turnover": 4.0,
+        "shareholder_turnover": 3.9,
         "turnover_score": 3
       }
     },
@@ -15580,36 +15580,6 @@
         "de_score": 3,
         "shareholder_turnover": 2.0,
         "turnover_score": 0
-      }
-    },
-    {
-      "ticker": "VNOM",
-      "name": "VIPER ENERGY INC CLASS A",
-      "sector": "Energy",
-      "score": 43,
-      "price": 41.71,
-      "market_cap": 21752971264,
-      "details": {
-        "pb_ratio": 1.57,
-        "pb_score": 10,
-        "drop_from_high_pct": -18.4,
-        "drop_score": 0,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-09-30",
-            "yoy_growth_pct": 19.6
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": 1.4,
-        "analyst_score": 0,
-        "fcf": 778000000,
-        "fcf_score": 15,
-        "debt_to_equity": 22.9,
-        "de_score": 10,
-        "shareholder_turnover": 4.6,
-        "turnover_score": 3
       }
     },
     {
@@ -15954,7 +15924,7 @@
         "revenue_score": 5,
         "analyst_mean": 2.47,
         "analyst_score": 0,
-        "fcf": 356535360,
+        "fcf": 360035360,
         "fcf_score": 15,
         "debt_to_equity": 91.1,
         "de_score": 3,
@@ -16053,7 +16023,7 @@
       "sector": "Health Care",
       "score": 43,
       "price": 9.86,
-      "market_cap": 1965629056,
+      "market_cap": 1953795200,
       "details": {
         "pb_ratio": 1.44,
         "pb_score": 20,
@@ -16128,7 +16098,7 @@
         "fcf_score": 15,
         "debt_to_equity": 111.8,
         "de_score": 3,
-        "shareholder_turnover": 2.6,
+        "shareholder_turnover": 2.5,
         "turnover_score": 0
       }
     },
@@ -16683,7 +16653,7 @@
         "fcf_score": 15,
         "debt_to_equity": 64.3,
         "de_score": 6,
-        "shareholder_turnover": 1.0,
+        "shareholder_turnover": 0.9,
         "turnover_score": 0
       }
     },
@@ -17107,7 +17077,7 @@
       "details": {
         "pb_ratio": 6.1,
         "pb_score": 0,
-        "drop_from_high_pct": -57.7,
+        "drop_from_high_pct": -57.3,
         "drop_score": 15,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -17197,7 +17167,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.45,
+        "analyst_mean": 2.52,
         "analyst_score": 0,
         "fcf": 103137128,
         "fcf_score": 15,
@@ -17737,7 +17707,7 @@
       "details": {
         "pb_ratio": 5.0,
         "pb_score": 0,
-        "drop_from_high_pct": -52.0,
+        "drop_from_high_pct": -51.1,
         "drop_score": 15,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -17802,7 +17772,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.5,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 47396624,
         "fcf_score": 15,
@@ -17973,7 +17943,7 @@
         "fcf_score": 0,
         "debt_to_equity": 67.6,
         "de_score": 6,
-        "shareholder_turnover": 0.9,
+        "shareholder_turnover": 0.8,
         "turnover_score": 0
       }
     },
@@ -18068,6 +18038,36 @@
       }
     },
     {
+      "ticker": "VNOM",
+      "name": "VIPER ENERGY INC CLASS A",
+      "sector": "Energy",
+      "score": 40,
+      "price": 41.71,
+      "market_cap": 21752971264,
+      "details": {
+        "pb_ratio": 1.57,
+        "pb_score": 10,
+        "drop_from_high_pct": -18.4,
+        "drop_score": 0,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-09-30",
+            "yoy_growth_pct": 19.6
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": 1.4,
+        "analyst_score": 0,
+        "fcf": 778000000,
+        "fcf_score": 15,
+        "debt_to_equity": 22.9,
+        "de_score": 10,
+        "shareholder_turnover": 0.7,
+        "turnover_score": 0
+      }
+    },
+    {
       "ticker": "KMX",
       "name": "CARMAX INC",
       "sector": "Consumer Discretionary",
@@ -18117,7 +18117,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.16,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 272884128,
         "fcf_score": 15,
@@ -18243,7 +18243,7 @@
         "fcf_score": 15,
         "debt_to_equity": 3.6,
         "de_score": 10,
-        "shareholder_turnover": 1.8,
+        "shareholder_turnover": 1.7,
         "turnover_score": 0
       }
     },
@@ -18268,7 +18268,7 @@
         "fcf_score": 15,
         "debt_to_equity": 9.0,
         "de_score": 10,
-        "shareholder_turnover": 1.8,
+        "shareholder_turnover": 1.7,
         "turnover_score": 0
       }
     },
@@ -18438,7 +18438,7 @@
         "fcf_score": 15,
         "debt_to_equity": 20.4,
         "de_score": 10,
-        "shareholder_turnover": 1.3,
+        "shareholder_turnover": 1.2,
         "turnover_score": 0
       }
     },
@@ -18462,7 +18462,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.71,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 110574496,
         "fcf_score": 15,
@@ -18583,7 +18583,7 @@
         "fcf_score": 15,
         "debt_to_equity": 9.6,
         "de_score": 10,
-        "shareholder_turnover": 1.3,
+        "shareholder_turnover": 1.4,
         "turnover_score": 0
       }
     },
@@ -18833,7 +18833,7 @@
         "fcf_score": 15,
         "debt_to_equity": 27.4,
         "de_score": 10,
-        "shareholder_turnover": 1.6,
+        "shareholder_turnover": 1.5,
         "turnover_score": 0
       }
     },
@@ -19353,7 +19353,7 @@
         "fcf_score": 15,
         "debt_to_equity": 103.0,
         "de_score": 3,
-        "shareholder_turnover": 0.8,
+        "shareholder_turnover": 0.9,
         "turnover_score": 0
       }
     },
@@ -20087,7 +20087,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 1.0,
         "analyst_score": 0,
         "fcf": 375198240,
         "fcf_score": 15,
@@ -20178,7 +20178,7 @@
         "fcf_score": 15,
         "debt_to_equity": 21.6,
         "de_score": 10,
-        "shareholder_turnover": 1.3,
+        "shareholder_turnover": 1.2,
         "turnover_score": 0
       }
     },
@@ -20208,7 +20208,7 @@
         "fcf_score": 15,
         "debt_to_equity": 94.7,
         "de_score": 3,
-        "shareholder_turnover": 1.2,
+        "shareholder_turnover": 1.1,
         "turnover_score": 0
       }
     },
@@ -20448,7 +20448,7 @@
         "fcf_score": 15,
         "debt_to_equity": 98.2,
         "de_score": 3,
-        "shareholder_turnover": 2.4,
+        "shareholder_turnover": 2.3,
         "turnover_score": 0
       }
     },
@@ -20478,7 +20478,7 @@
         "fcf_score": 15,
         "debt_to_equity": 9.9,
         "de_score": 10,
-        "shareholder_turnover": 1.0,
+        "shareholder_turnover": 0.9,
         "turnover_score": 0
       }
     },
@@ -20558,7 +20558,7 @@
         "fcf_score": 0,
         "debt_to_equity": 16.5,
         "de_score": 10,
-        "shareholder_turnover": 0.8,
+        "shareholder_turnover": 0.7,
         "turnover_score": 0
       }
     },
@@ -20697,7 +20697,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.14,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 91420000,
         "fcf_score": 15,
@@ -20828,7 +20828,7 @@
       "sector": "Information Technology",
       "score": 38,
       "price": 23.58,
-      "market_cap": 1761980800,
+      "market_cap": 1775582848,
       "details": {
         "pb_ratio": 2.12,
         "pb_score": 0,
@@ -20987,13 +20987,13 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.78,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 70364496,
         "fcf_score": 15,
         "debt_to_equity": 99.6,
         "de_score": 3,
-        "shareholder_turnover": 2.1,
+        "shareholder_turnover": 2.0,
         "turnover_score": 0
       }
     },
@@ -21198,7 +21198,7 @@
         "fcf_score": 15,
         "debt_to_equity": 2.5,
         "de_score": 10,
-        "shareholder_turnover": 1.1,
+        "shareholder_turnover": 1.0,
         "turnover_score": 0
       }
     },
@@ -21338,7 +21338,7 @@
         "fcf_score": 15,
         "debt_to_equity": 116.8,
         "de_score": 3,
-        "shareholder_turnover": 2.3,
+        "shareholder_turnover": 2.4,
         "turnover_score": 0
       }
     },
@@ -21363,7 +21363,7 @@
         "fcf_score": 0,
         "debt_to_equity": 15.1,
         "de_score": 10,
-        "shareholder_turnover": 0.8,
+        "shareholder_turnover": 0.7,
         "turnover_score": 0
       }
     },
@@ -21483,7 +21483,7 @@
       "sector": "Consumer Discretionary",
       "score": 38,
       "price": 31.69,
-      "market_cap": 503309984,
+      "market_cap": 503143680,
       "details": {
         "pb_ratio": 1.74,
         "pb_score": 10,
@@ -22152,7 +22152,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 1.91,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": -590768128,
         "fcf_score": 0,
@@ -22168,7 +22168,7 @@
       "sector": "Communication",
       "score": 36,
       "price": 26.3,
-      "market_cap": 14105029632,
+      "market_cap": 14103952384,
       "details": {
         "pb_ratio": 1.67,
         "pb_score": 10,
@@ -22188,7 +22188,7 @@
         "fcf_score": 15,
         "debt_to_equity": 31.8,
         "de_score": 6,
-        "shareholder_turnover": 0.6,
+        "shareholder_turnover": 0.5,
         "turnover_score": 0
       }
     },
@@ -22423,7 +22423,7 @@
       "sector": "Communication",
       "score": 36,
       "price": 29.25,
-      "market_cap": 15687152640,
+      "market_cap": 15685954560,
       "details": {
         "pb_ratio": 1.86,
         "pb_score": 10,
@@ -23102,7 +23102,7 @@
       "details": {
         "pb_ratio": 10.28,
         "pb_score": 0,
-        "drop_from_high_pct": -42.6,
+        "drop_from_high_pct": -41.0,
         "drop_score": 15,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -23112,7 +23112,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.71,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 525124992,
         "fcf_score": 15,
@@ -23142,7 +23142,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.94,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 366750016,
         "fcf_score": 15,
@@ -23208,7 +23208,7 @@
         "fcf_score": 0,
         "debt_to_equity": 156.0,
         "de_score": 0,
-        "shareholder_turnover": 1.5,
+        "shareholder_turnover": 1.4,
         "turnover_score": 0
       }
     },
@@ -23792,7 +23792,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.29,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -24278,7 +24278,7 @@
         "fcf_score": 15,
         "debt_to_equity": 297.9,
         "de_score": 0,
-        "shareholder_turnover": 2.5,
+        "shareholder_turnover": 0.5,
         "turnover_score": 0
       }
     },
@@ -24302,7 +24302,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 1.67,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -25353,7 +25353,7 @@
         "fcf_score": 15,
         "debt_to_equity": 72.1,
         "de_score": 6,
-        "shareholder_turnover": 1.3,
+        "shareholder_turnover": 1.2,
         "turnover_score": 0
       }
     },
@@ -25527,7 +25527,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.29,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 2841375,
         "fcf_score": 15,
@@ -25662,7 +25662,7 @@
       "details": {
         "pb_ratio": 2.9,
         "pb_score": 0,
-        "drop_from_high_pct": -26.8,
+        "drop_from_high_pct": -25.5,
         "drop_score": 8,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -25702,7 +25702,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.36,
+        "analyst_mean": 1.4,
         "analyst_score": 0,
         "fcf": 141287504,
         "fcf_score": 15,
@@ -25768,7 +25768,7 @@
         "fcf_score": 15,
         "debt_to_equity": 45.5,
         "de_score": 6,
-        "shareholder_turnover": 2.1,
+        "shareholder_turnover": 2.0,
         "turnover_score": 0
       }
     },
@@ -26003,7 +26003,7 @@
         "fcf_score": 15,
         "debt_to_equity": 69.0,
         "de_score": 6,
-        "shareholder_turnover": 1.6,
+        "shareholder_turnover": 1.5,
         "turnover_score": 0
       }
     },
@@ -26213,7 +26213,7 @@
         "fcf_score": 15,
         "debt_to_equity": 61.8,
         "de_score": 6,
-        "shareholder_turnover": 1.0,
+        "shareholder_turnover": 0.9,
         "turnover_score": 0
       }
     },
@@ -26553,7 +26553,7 @@
         "fcf_score": 0,
         "debt_to_equity": 129.2,
         "de_score": 3,
-        "shareholder_turnover": 1.3,
+        "shareholder_turnover": 1.2,
         "turnover_score": 0
       }
     },
@@ -27330,7 +27330,7 @@
       "price": 35.24,
       "market_cap": 1106100096,
       "details": {
-        "pb_ratio": 4.68,
+        "pb_ratio": 4.44,
         "pb_score": 0,
         "drop_from_high_pct": -25.5,
         "drop_score": 8,
@@ -27383,7 +27383,7 @@
       "sector": "Health Care",
       "score": 33,
       "price": 30.2,
-      "market_cap": 1287979392,
+      "market_cap": 1288094976,
       "details": {
         "pb_ratio": 1.58,
         "pb_score": 10,
@@ -27658,7 +27658,7 @@
         "fcf_score": 15,
         "debt_to_equity": 110.4,
         "de_score": 3,
-        "shareholder_turnover": 0.8,
+        "shareholder_turnover": 0.7,
         "turnover_score": 0
       }
     },
@@ -28113,7 +28113,7 @@
         "fcf_score": 15,
         "debt_to_equity": 58.2,
         "de_score": 6,
-        "shareholder_turnover": 0.8,
+        "shareholder_turnover": 0.7,
         "turnover_score": 0
       }
     },
@@ -28412,7 +28412,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.96,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 248309632,
         "fcf_score": 15,
@@ -28642,9 +28642,9 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.67,
+        "analyst_mean": null,
         "analyst_score": 0,
-        "fcf": 16111375,
+        "fcf": 13861375,
         "fcf_score": 15,
         "debt_to_equity": 105.0,
         "de_score": 3,
@@ -28678,7 +28678,7 @@
         "fcf_score": 0,
         "debt_to_equity": 65.4,
         "de_score": 6,
-        "shareholder_turnover": 1.5,
+        "shareholder_turnover": 1.4,
         "turnover_score": 0
       }
     },
@@ -28727,7 +28727,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 1.2,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": -416415264,
         "fcf_score": 0,
@@ -28757,7 +28757,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 2.88,
         "analyst_score": 0,
         "fcf": 360554624,
         "fcf_score": 15,
@@ -28882,12 +28882,12 @@
       "name": "ASTRONICS CORP CLASS B",
       "sector": "Industrials",
       "score": 31,
-      "price": 57.12,
-      "market_cap": 2463397632,
+      "price": 59.99,
+      "market_cap": 2587171328,
       "details": {
-        "pb_ratio": 9.64,
+        "pb_ratio": 10.13,
         "pb_score": 0,
-        "drop_from_high_pct": -39.4,
+        "drop_from_high_pct": -36.4,
         "drop_score": 8,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -28933,7 +28933,7 @@
         "fcf_score": 15,
         "debt_to_equity": 247.6,
         "de_score": 0,
-        "shareholder_turnover": 4.2,
+        "shareholder_turnover": 4.1,
         "turnover_score": 3
       }
     },
@@ -29043,7 +29043,7 @@
         "fcf_score": 15,
         "debt_to_equity": 35.6,
         "de_score": 6,
-        "shareholder_turnover": 0.5,
+        "shareholder_turnover": 0.4,
         "turnover_score": 0
       }
     },
@@ -29638,7 +29638,7 @@
         "fcf_score": 0,
         "debt_to_equity": 188.0,
         "de_score": 0,
-        "shareholder_turnover": 1.2,
+        "shareholder_turnover": 1.1,
         "turnover_score": 0
       }
     },
@@ -29848,7 +29848,7 @@
         "fcf_score": 15,
         "debt_to_equity": 2.0,
         "de_score": 10,
-        "shareholder_turnover": 0.7,
+        "shareholder_turnover": 0.6,
         "turnover_score": 0
       }
     },
@@ -29962,7 +29962,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.62,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 822287488,
         "fcf_score": 15,
@@ -30328,7 +30328,7 @@
         "fcf_score": 15,
         "debt_to_equity": 222.0,
         "de_score": 0,
-        "shareholder_turnover": 0.6,
+        "shareholder_turnover": 0.5,
         "turnover_score": 0
       }
     },
@@ -31097,7 +31097,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 1.75,
         "analyst_score": 0,
         "fcf": 51137500,
         "fcf_score": 15,
@@ -31533,7 +31533,7 @@
       "sector": "Information Technology",
       "score": 30,
       "price": 98.55,
-      "market_cap": 2562300160,
+      "market_cap": 2560189952,
       "details": {
         "pb_ratio": 2.48,
         "pb_score": 0,
@@ -31758,7 +31758,7 @@
         "fcf_score": 0,
         "debt_to_equity": 19.2,
         "de_score": 10,
-        "shareholder_turnover": 1.2,
+        "shareholder_turnover": 1.1,
         "turnover_score": 0
       }
     },
@@ -31908,7 +31908,7 @@
         "fcf_score": 15,
         "debt_to_equity": 3.4,
         "de_score": 10,
-        "shareholder_turnover": 0.7,
+        "shareholder_turnover": 0.6,
         "turnover_score": 0
       }
     },
@@ -32082,7 +32082,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.86,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 61414000,
         "fcf_score": 15,
@@ -32368,7 +32368,7 @@
       "sector": "Financials",
       "score": 30,
       "price": 38.77,
-      "market_cap": 1677363456,
+      "market_cap": 1677420160,
       "details": {
         "pb_ratio": 4.2,
         "pb_score": 0,
@@ -32593,7 +32593,7 @@
       "sector": "Health Care",
       "score": 30,
       "price": 26.9,
-      "market_cap": 823029376,
+      "market_cap": 824026816,
       "details": {
         "pb_ratio": 2.05,
         "pb_score": 0,
@@ -32818,7 +32818,7 @@
         "fcf_score": 15,
         "debt_to_equity": 1.1,
         "de_score": 10,
-        "shareholder_turnover": 0.9,
+        "shareholder_turnover": 0.8,
         "turnover_score": 0
       }
     },
@@ -32993,7 +32993,7 @@
         "fcf_score": 15,
         "debt_to_equity": 21.8,
         "de_score": 10,
-        "shareholder_turnover": 1.2,
+        "shareholder_turnover": 1.1,
         "turnover_score": 0
       }
     },
@@ -33323,7 +33323,7 @@
         "fcf_score": 0,
         "debt_to_equity": 35.4,
         "de_score": 6,
-        "shareholder_turnover": 1.0,
+        "shareholder_turnover": 1.1,
         "turnover_score": 0
       }
     },
@@ -33378,7 +33378,7 @@
         "fcf_score": 0,
         "debt_to_equity": 75.0,
         "de_score": 6,
-        "shareholder_turnover": 0.9,
+        "shareholder_turnover": 0.8,
         "turnover_score": 0
       }
     },
@@ -33583,7 +33583,7 @@
         "fcf_score": 0,
         "debt_to_equity": 219.6,
         "de_score": 0,
-        "shareholder_turnover": 0.9,
+        "shareholder_turnover": 0.8,
         "turnover_score": 0
       }
     },
@@ -33613,7 +33613,7 @@
         "fcf_score": 15,
         "debt_to_equity": 181.7,
         "de_score": 0,
-        "shareholder_turnover": 1.1,
+        "shareholder_turnover": 1.0,
         "turnover_score": 0
       }
     },
@@ -33643,7 +33643,7 @@
         "fcf_score": 15,
         "debt_to_equity": 288.3,
         "de_score": 0,
-        "shareholder_turnover": 1.6,
+        "shareholder_turnover": 1.5,
         "turnover_score": 0
       }
     },
@@ -33808,7 +33808,7 @@
         "fcf_score": 15,
         "debt_to_equity": 183.1,
         "de_score": 0,
-        "shareholder_turnover": 2.9,
+        "shareholder_turnover": 2.8,
         "turnover_score": 0
       }
     },
@@ -33838,7 +33838,7 @@
         "fcf_score": 15,
         "debt_to_equity": 153.6,
         "de_score": 0,
-        "shareholder_turnover": 1.0,
+        "shareholder_turnover": 0.9,
         "turnover_score": 0
       }
     },
@@ -34033,7 +34033,7 @@
         "fcf_score": 15,
         "debt_to_equity": 136.6,
         "de_score": 3,
-        "shareholder_turnover": 2.3,
+        "shareholder_turnover": 2.2,
         "turnover_score": 0
       }
     },
@@ -34463,7 +34463,7 @@
         "fcf_score": 15,
         "debt_to_equity": 196.9,
         "de_score": 0,
-        "shareholder_turnover": 1.2,
+        "shareholder_turnover": 1.3,
         "turnover_score": 0
       }
     },
@@ -34583,7 +34583,7 @@
         "fcf_score": 0,
         "debt_to_equity": 85.2,
         "de_score": 3,
-        "shareholder_turnover": 1.3,
+        "shareholder_turnover": 1.2,
         "turnover_score": 0
       }
     },
@@ -34608,7 +34608,7 @@
         "fcf_score": 15,
         "debt_to_equity": 128.2,
         "de_score": 3,
-        "shareholder_turnover": 1.9,
+        "shareholder_turnover": 1.8,
         "turnover_score": 0
       }
     },
@@ -35358,7 +35358,7 @@
         "fcf_score": 15,
         "debt_to_equity": 47.1,
         "de_score": 6,
-        "shareholder_turnover": 0.6,
+        "shareholder_turnover": 0.5,
         "turnover_score": 0
       }
     },
@@ -35652,7 +35652,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.42,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 1239250048,
         "fcf_score": 15,
@@ -35702,7 +35702,7 @@
       "details": {
         "pb_ratio": 30.32,
         "pb_score": 0,
-        "drop_from_high_pct": -5.0,
+        "drop_from_high_pct": -3.7,
         "drop_score": 0,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -36138,7 +36138,7 @@
         "fcf_score": 15,
         "debt_to_equity": 70.5,
         "de_score": 6,
-        "shareholder_turnover": 1.0,
+        "shareholder_turnover": 0.9,
         "turnover_score": 0
       }
     },
@@ -36708,7 +36708,7 @@
         "fcf_score": 15,
         "debt_to_equity": 65.2,
         "de_score": 6,
-        "shareholder_turnover": 1.5,
+        "shareholder_turnover": 1.3,
         "turnover_score": 0
       }
     },
@@ -36882,7 +36882,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.83,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 938924992,
         "fcf_score": 15,
@@ -37092,7 +37092,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.09,
+        "analyst_mean": 2.14,
         "analyst_score": 0,
         "fcf": 1080869632,
         "fcf_score": 15,
@@ -37128,7 +37128,7 @@
         "fcf_score": 15,
         "debt_to_equity": 42.2,
         "de_score": 6,
-        "shareholder_turnover": 1.1,
+        "shareholder_turnover": 1.0,
         "turnover_score": 0
       }
     },
@@ -37188,7 +37188,7 @@
         "fcf_score": 15,
         "debt_to_equity": 78.4,
         "de_score": 6,
-        "shareholder_turnover": 0.4,
+        "shareholder_turnover": 0.3,
         "turnover_score": 0
       }
     },
@@ -37219,36 +37219,6 @@
         "debt_to_equity": 51.9,
         "de_score": 6,
         "shareholder_turnover": 0.6,
-        "turnover_score": 0
-      }
-    },
-    {
-      "ticker": "WTRG",
-      "name": "ESSENTIAL UTILITIES INC",
-      "sector": "Utilities",
-      "score": 26,
-      "price": 46.64,
-      "market_cap": 13356577792,
-      "details": {
-        "pb_ratio": 1.87,
-        "pb_score": 10,
-        "drop_from_high_pct": -0.1,
-        "drop_score": 0,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-09-30",
-            "yoy_growth_pct": 1.1
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": 3.0,
-        "analyst_score": 8,
-        "fcf": -709400640,
-        "fcf_score": 0,
-        "debt_to_equity": 122.5,
-        "de_score": 3,
-        "shareholder_turnover": 0.5,
         "turnover_score": 0
       }
     },
@@ -37778,7 +37748,7 @@
         "fcf_score": 15,
         "debt_to_equity": 44.5,
         "de_score": 6,
-        "shareholder_turnover": 1.6,
+        "shareholder_turnover": 1.5,
         "turnover_score": 0
       }
     },
@@ -38487,7 +38457,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.38,
+        "analyst_mean": 2.12,
         "analyst_score": 0,
         "fcf": 376314752,
         "fcf_score": 15,
@@ -38637,7 +38607,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.85,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 262853376,
         "fcf_score": 15,
@@ -39292,7 +39262,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.86,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 46618248,
         "fcf_score": 15,
@@ -39448,7 +39418,7 @@
         "fcf_score": 15,
         "debt_to_equity": 32.8,
         "de_score": 6,
-        "shareholder_turnover": 0.5,
+        "shareholder_turnover": 0.6,
         "turnover_score": 0
       }
     },
@@ -39583,7 +39553,7 @@
         "fcf_score": 0,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 0.4,
+        "shareholder_turnover": 0.3,
         "turnover_score": 0
       }
     },
@@ -39633,7 +39603,7 @@
         "fcf_score": 15,
         "debt_to_equity": 14.5,
         "de_score": 10,
-        "shareholder_turnover": 0.4,
+        "shareholder_turnover": 0.3,
         "turnover_score": 0
       }
     },
@@ -39853,7 +39823,7 @@
         "fcf_score": 15,
         "debt_to_equity": 0.8,
         "de_score": 10,
-        "shareholder_turnover": 1.6,
+        "shareholder_turnover": 1.5,
         "turnover_score": 0
       }
     },
@@ -40078,7 +40048,7 @@
         "fcf_score": 0,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 0.6,
+        "shareholder_turnover": 0.5,
         "turnover_score": 0
       }
     },
@@ -40427,7 +40397,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.0,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 682801728,
         "fcf_score": 15,
@@ -40798,7 +40768,7 @@
       "sector": "Financials",
       "score": 25,
       "price": 42.37,
-      "market_cap": 2973873920,
+      "market_cap": 2937547264,
       "details": {
         "pb_ratio": 1.05,
         "pb_score": 20,
@@ -41068,7 +41038,7 @@
         "fcf_score": 15,
         "debt_to_equity": 187.1,
         "de_score": 0,
-        "shareholder_turnover": 0.7,
+        "shareholder_turnover": 0.6,
         "turnover_score": 0
       }
     },
@@ -41318,7 +41288,7 @@
       "sector": "Financials",
       "score": 25,
       "price": 14.7,
-      "market_cap": 2154423552,
+      "market_cap": 2154745344,
       "details": {
         "pb_ratio": 1.14,
         "pb_score": 20,
@@ -43453,7 +43423,7 @@
       "sector": "Financials",
       "score": 25,
       "price": 26.94,
-      "market_cap": 437317824,
+      "market_cap": 436794688,
       "details": {
         "pb_ratio": 1.14,
         "pb_score": 20,
@@ -43607,7 +43577,7 @@
       "details": {
         "pb_ratio": 2.21,
         "pb_score": 0,
-        "drop_from_high_pct": -0.5,
+        "drop_from_high_pct": -0.6,
         "drop_score": 0,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -44273,7 +44243,7 @@
         "fcf_score": 15,
         "debt_to_equity": 88.5,
         "de_score": 3,
-        "shareholder_turnover": 0.7,
+        "shareholder_turnover": 0.6,
         "turnover_score": 0
       }
     },
@@ -45288,7 +45258,7 @@
         "fcf_score": 15,
         "debt_to_equity": 126.8,
         "de_score": 3,
-        "shareholder_turnover": 1.1,
+        "shareholder_turnover": 1.0,
         "turnover_score": 0
       }
     },
@@ -46002,7 +45972,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 1.57,
         "analyst_score": 0,
         "fcf": 85523000,
         "fcf_score": 15,
@@ -46478,7 +46448,7 @@
         "fcf_score": 15,
         "debt_to_equity": 83.3,
         "de_score": 3,
-        "shareholder_turnover": 1.3,
+        "shareholder_turnover": 1.2,
         "turnover_score": 0
       }
     },
@@ -46778,7 +46748,7 @@
         "fcf_score": 15,
         "debt_to_equity": 86.0,
         "de_score": 3,
-        "shareholder_turnover": 1.4,
+        "shareholder_turnover": 1.3,
         "turnover_score": 0
       }
     },
@@ -46928,7 +46898,7 @@
         "fcf_score": 15,
         "debt_to_equity": 97.7,
         "de_score": 3,
-        "shareholder_turnover": 1.5,
+        "shareholder_turnover": 1.4,
         "turnover_score": 0
       }
     },
@@ -47293,7 +47263,7 @@
       "sector": "Information Technology",
       "score": 23,
       "price": 16.3,
-      "market_cap": 291928288,
+      "market_cap": 292426432,
       "details": {
         "pb_ratio": 3.39,
         "pb_score": 0,
@@ -47343,7 +47313,7 @@
         "fcf_score": 15,
         "debt_to_equity": 107.0,
         "de_score": 3,
-        "shareholder_turnover": 1.3,
+        "shareholder_turnover": 1.4,
         "turnover_score": 0
       }
     },
@@ -47392,7 +47362,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 1.5,
+        "analyst_mean": 1.56,
         "analyst_score": 0,
         "fcf": 26501249024,
         "fcf_score": 15,
@@ -47777,7 +47747,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.89,
+        "analyst_mean": 2.88,
         "analyst_score": 0,
         "fcf": 403712384,
         "fcf_score": 15,
@@ -47827,7 +47797,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.92,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 430500000,
         "fcf_score": 15,
@@ -47858,7 +47828,7 @@
         "fcf_score": 15,
         "debt_to_equity": 48.8,
         "de_score": 6,
-        "shareholder_turnover": 0.7,
+        "shareholder_turnover": 0.6,
         "turnover_score": 0
       }
     },
@@ -47982,7 +47952,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.5,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": -232828752,
         "fcf_score": 0,
@@ -48138,7 +48108,7 @@
         "fcf_score": 15,
         "debt_to_equity": 42.8,
         "de_score": 6,
-        "shareholder_turnover": 1.1,
+        "shareholder_turnover": 1.0,
         "turnover_score": 0
       }
     },
@@ -50002,7 +49972,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.38,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 144987248,
         "fcf_score": 15,
@@ -50022,7 +49992,7 @@
       "details": {
         "pb_ratio": 5.13,
         "pb_score": 0,
-        "drop_from_high_pct": -12.5,
+        "drop_from_high_pct": -11.7,
         "drop_score": 0,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -50032,7 +50002,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.25,
+        "analyst_mean": 1.29,
         "analyst_score": 0,
         "fcf": 165232000,
         "fcf_score": 15,
@@ -50068,7 +50038,7 @@
         "fcf_score": 15,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 1.9,
+        "shareholder_turnover": 1.8,
         "turnover_score": 0
       }
     },
@@ -50128,7 +50098,7 @@
         "fcf_score": 15,
         "debt_to_equity": 207.1,
         "de_score": 0,
-        "shareholder_turnover": 1.0,
+        "shareholder_turnover": 0.9,
         "turnover_score": 0
       }
     },
@@ -50188,7 +50158,7 @@
         "fcf_score": 15,
         "debt_to_equity": 153.3,
         "de_score": 0,
-        "shareholder_turnover": 1.7,
+        "shareholder_turnover": 1.6,
         "turnover_score": 0
       }
     },
@@ -50237,7 +50207,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.22,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 401712512,
         "fcf_score": 15,
@@ -50778,7 +50748,7 @@
         "fcf_score": 0,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 1.4,
+        "shareholder_turnover": 1.3,
         "turnover_score": 0
       }
     },
@@ -51383,6 +51353,36 @@
       }
     },
     {
+      "ticker": "WTRG",
+      "name": "ESSENTIAL UTILITIES INC",
+      "sector": "Utilities",
+      "score": 18,
+      "price": 46.64,
+      "market_cap": 13356577792,
+      "details": {
+        "pb_ratio": 1.87,
+        "pb_score": 10,
+        "drop_from_high_pct": -0.1,
+        "drop_score": 0,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-09-30",
+            "yoy_growth_pct": 1.1
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": null,
+        "analyst_score": 0,
+        "fcf": -709400640,
+        "fcf_score": 0,
+        "debt_to_equity": 122.5,
+        "de_score": 3,
+        "shareholder_turnover": 0.5,
+        "turnover_score": 0
+      }
+    },
+    {
       "ticker": "FIVE",
       "name": "FIVE BELOW INC",
       "sector": "Consumer Discretionary",
@@ -51403,7 +51403,7 @@
         "fcf_score": 15,
         "debt_to_equity": 82.3,
         "de_score": 3,
-        "shareholder_turnover": 1.2,
+        "shareholder_turnover": 1.1,
         "turnover_score": 0
       }
     },
@@ -51688,7 +51688,7 @@
         "fcf_score": 15,
         "debt_to_equity": 87.4,
         "de_score": 3,
-        "shareholder_turnover": 2.2,
+        "shareholder_turnover": 2.1,
         "turnover_score": 0
       }
     },
@@ -51828,7 +51828,7 @@
       "sector": "Utilities",
       "score": 18,
       "price": 139.29,
-      "market_cap": 3517725952,
+      "market_cap": 3405493248,
       "details": {
         "pb_ratio": 1.99,
         "pb_score": 10,
@@ -51858,7 +51858,7 @@
       "sector": "Financials",
       "score": 18,
       "price": 72.1,
-      "market_cap": 1495753344,
+      "market_cap": 1492495488,
       "details": {
         "pb_ratio": 1.82,
         "pb_score": 10,
@@ -52363,7 +52363,7 @@
         "fcf_score": 0,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 0.5,
+        "shareholder_turnover": 0.4,
         "turnover_score": 0
       }
     },
@@ -52783,7 +52783,7 @@
         "fcf_score": 0,
         "debt_to_equity": 164.4,
         "de_score": 0,
-        "shareholder_turnover": 1.0,
+        "shareholder_turnover": 0.9,
         "turnover_score": 0
       }
     },
@@ -52832,7 +52832,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 1.43,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -53268,7 +53268,7 @@
         "fcf_score": 0,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 0.4,
+        "shareholder_turnover": 0.3,
         "turnover_score": 0
       }
     },
@@ -54318,7 +54318,7 @@
         "fcf_score": 0,
         "debt_to_equity": 163.6,
         "de_score": 0,
-        "shareholder_turnover": 2.2,
+        "shareholder_turnover": 2.1,
         "turnover_score": 0
       }
     },
@@ -54747,7 +54747,7 @@
       "details": {
         "pb_ratio": 3.23,
         "pb_score": 0,
-        "drop_from_high_pct": -0.1,
+        "drop_from_high_pct": -0.2,
         "drop_score": 0,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -54763,7 +54763,7 @@
         "fcf_score": 0,
         "debt_to_equity": 36.0,
         "de_score": 6,
-        "shareholder_turnover": 1.0,
+        "shareholder_turnover": 1.1,
         "turnover_score": 0
       }
     },
@@ -54773,7 +54773,7 @@
       "sector": "Health Care",
       "score": 11,
       "price": 19.02,
-      "market_cap": 963345920,
+      "market_cap": 964322176,
       "details": {
         "pb_ratio": 2.21,
         "pb_score": 0,
@@ -55223,7 +55223,7 @@
         "fcf_score": 0,
         "debt_to_equity": 147.7,
         "de_score": 3,
-        "shareholder_turnover": 1.0,
+        "shareholder_turnover": 0.9,
         "turnover_score": 0
       }
     },
@@ -55302,7 +55302,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.21,
+        "analyst_mean": 2.14,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -56315,7 +56315,7 @@
         "fcf_score": 15,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 0.8,
+        "shareholder_turnover": 0.9,
         "turnover_score": 0
       }
     },
@@ -56405,36 +56405,6 @@
       }
     },
     {
-      "ticker": "MPT",
-      "name": "MEDICAL PROPERTIES TRUST REIT INC",
-      "sector": "Real Estate",
-      "score": 78,
-      "price": 1.85,
-      "market_cap": 1089464960,
-      "details": {
-        "pb_ratio": 0.24,
-        "pb_score": 30,
-        "drop_from_high_pct": -71.4,
-        "drop_score": 20,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-09-30",
-            "yoy_growth_pct": 11.4
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": 3.0,
-        "analyst_score": 8,
-        "fcf": 735235648,
-        "fcf_score": 15,
-        "debt_to_equity": 200.3,
-        "de_score": 0,
-        "shareholder_turnover": 2.3,
-        "turnover_score": 0
-      }
-    },
-    {
       "ticker": "CCOI",
       "name": "COGENT COMMUNICATIONS HOLDINGS INC",
       "sector": "Communication",
@@ -56510,7 +56480,7 @@
         "fcf_score": 15,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 3.1,
+        "shareholder_turnover": 3.2,
         "turnover_score": 3
       }
     },
@@ -56540,7 +56510,7 @@
         "fcf_score": 15,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 7.0,
+        "shareholder_turnover": 6.9,
         "turnover_score": 6
       }
     },
@@ -56719,31 +56689,6 @@
         "de_score": 6,
         "shareholder_turnover": 3.9,
         "turnover_score": 3
-      }
-    },
-    {
-      "ticker": "LUMN",
-      "name": "LUMEN TECHNOLOGIES INC",
-      "sector": "Communication",
-      "score": 73,
-      "price": 3.79,
-      "market_cap": 3907651840,
-      "details": {
-        "pb_ratio": -2.27,
-        "pb_score": 30,
-        "drop_from_high_pct": -66.5,
-        "drop_score": 20,
-        "revenue_growth_quarters": 0,
-        "revenue_growth_detail": [],
-        "revenue_score": 0,
-        "analyst_mean": 3.0,
-        "analyst_score": 8,
-        "fcf": 2263624960,
-        "fcf_score": 15,
-        "debt_to_equity": null,
-        "de_score": 0,
-        "shareholder_turnover": 1.0,
-        "turnover_score": 0
       }
     },
     {
@@ -56972,7 +56917,7 @@
         "fcf_score": 15,
         "debt_to_equity": 127.9,
         "de_score": 3,
-        "shareholder_turnover": 1.8,
+        "shareholder_turnover": 1.7,
         "turnover_score": 0
       }
     },
@@ -57116,7 +57061,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.6,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 288815392,
         "fcf_score": 15,
@@ -57152,7 +57097,7 @@
         "fcf_score": 15,
         "debt_to_equity": 50.4,
         "de_score": 6,
-        "shareholder_turnover": 1.4,
+        "shareholder_turnover": 1.3,
         "turnover_score": 0
       }
     },
@@ -57212,7 +57157,7 @@
         "fcf_score": 15,
         "debt_to_equity": 34.2,
         "de_score": 6,
-        "shareholder_turnover": 1.0,
+        "shareholder_turnover": 0.9,
         "turnover_score": 0
       }
     },
@@ -57222,7 +57167,7 @@
       "sector": "Information Technology",
       "score": 71,
       "price": 18.99,
-      "market_cap": 455608000,
+      "market_cap": 455308800,
       "details": {
         "pb_ratio": 0.78,
         "pb_score": 30,
@@ -57291,7 +57236,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.6,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 49640248,
         "fcf_score": 15,
@@ -57437,6 +57382,36 @@
       }
     },
     {
+      "ticker": "MPT",
+      "name": "MEDICAL PROPERTIES TRUST REIT INC",
+      "sector": "Real Estate",
+      "score": 70,
+      "price": 1.85,
+      "market_cap": 1089464960,
+      "details": {
+        "pb_ratio": 0.24,
+        "pb_score": 30,
+        "drop_from_high_pct": -71.4,
+        "drop_score": 20,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-09-30",
+            "yoy_growth_pct": 11.4
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": null,
+        "analyst_score": 0,
+        "fcf": 735235648,
+        "fcf_score": 15,
+        "debt_to_equity": 200.3,
+        "de_score": 0,
+        "shareholder_turnover": 2.3,
+        "turnover_score": 0
+      }
+    },
+    {
       "ticker": "GT",
       "name": "GOODYEAR TIRE & RUBBER",
       "sector": "Consumer Discretionary",
@@ -57487,7 +57462,7 @@
         "fcf_score": 15,
         "debt_to_equity": 27.4,
         "de_score": 10,
-        "shareholder_turnover": 1.8,
+        "shareholder_turnover": 1.7,
         "turnover_score": 0
       }
     },
@@ -57531,7 +57506,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.0,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 60228624,
         "fcf_score": 15,
@@ -57627,7 +57602,7 @@
         "fcf_score": 15,
         "debt_to_equity": 213.3,
         "de_score": 0,
-        "shareholder_turnover": 1.7,
+        "shareholder_turnover": 1.6,
         "turnover_score": 0
       }
     },
@@ -57641,7 +57616,7 @@
       "details": {
         "pb_ratio": 0.72,
         "pb_score": 30,
-        "drop_from_high_pct": -54.4,
+        "drop_from_high_pct": -54.1,
         "drop_score": 15,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -57677,7 +57652,7 @@
         "fcf_score": 15,
         "debt_to_equity": 2.3,
         "de_score": 10,
-        "shareholder_turnover": 0.5,
+        "shareholder_turnover": 0.6,
         "turnover_score": 0
       }
     },
@@ -57901,7 +57876,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.19,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 125532496,
         "fcf_score": 15,
@@ -58207,7 +58182,7 @@
         "fcf_score": 15,
         "debt_to_equity": 30.9,
         "de_score": 6,
-        "shareholder_turnover": 1.7,
+        "shareholder_turnover": 1.6,
         "turnover_score": 0
       }
     },
@@ -58237,7 +58212,7 @@
         "fcf_score": 15,
         "debt_to_equity": 4.8,
         "de_score": 10,
-        "shareholder_turnover": 1.8,
+        "shareholder_turnover": 1.9,
         "turnover_score": 0
       }
     },
@@ -58412,6 +58387,31 @@
       }
     },
     {
+      "ticker": "LUMN",
+      "name": "LUMEN TECHNOLOGIES INC",
+      "sector": "Communication",
+      "score": 65,
+      "price": 3.79,
+      "market_cap": 3907651840,
+      "details": {
+        "pb_ratio": -2.27,
+        "pb_score": 30,
+        "drop_from_high_pct": -66.5,
+        "drop_score": 20,
+        "revenue_growth_quarters": 0,
+        "revenue_growth_detail": [],
+        "revenue_score": 0,
+        "analyst_mean": null,
+        "analyst_score": 0,
+        "fcf": 2263624960,
+        "fcf_score": 15,
+        "debt_to_equity": null,
+        "de_score": 0,
+        "shareholder_turnover": 1.0,
+        "turnover_score": 0
+      }
+    },
+    {
       "ticker": "GTX",
       "name": "GARRETT MOTION",
       "sector": "Consumer Discretionary",
@@ -58523,7 +58523,7 @@
         "revenue_score": 5,
         "analyst_mean": null,
         "analyst_score": 0,
-        "fcf": 63617376,
+        "fcf": 56828000,
         "fcf_score": 15,
         "debt_to_equity": 0.8,
         "de_score": 10,
@@ -58557,7 +58557,7 @@
         "fcf_score": 15,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 1.6,
+        "shareholder_turnover": 1.5,
         "turnover_score": 0
       }
     },
@@ -58861,7 +58861,7 @@
       "details": {
         "pb_ratio": 0.49,
         "pb_score": 30,
-        "drop_from_high_pct": -89.3,
+        "drop_from_high_pct": -89.2,
         "drop_score": 20,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -58872,7 +58872,7 @@
         "fcf_score": 15,
         "debt_to_equity": 155.4,
         "de_score": 0,
-        "shareholder_turnover": 2.3,
+        "shareholder_turnover": 2.2,
         "turnover_score": 0
       }
     },
@@ -59222,7 +59222,7 @@
         "fcf_score": 15,
         "debt_to_equity": 71.1,
         "de_score": 6,
-        "shareholder_turnover": 3.0,
+        "shareholder_turnover": 2.9,
         "turnover_score": 0
       }
     },
@@ -59382,7 +59382,7 @@
         "fcf_score": 15,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 4.0,
+        "shareholder_turnover": 3.9,
         "turnover_score": 3
       }
     },
@@ -59421,7 +59421,7 @@
       "details": {
         "pb_ratio": 0.31,
         "pb_score": 30,
-        "drop_from_high_pct": -43.7,
+        "drop_from_high_pct": -42.9,
         "drop_score": 15,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -59507,7 +59507,7 @@
         "fcf_score": 15,
         "debt_to_equity": 124.3,
         "de_score": 3,
-        "shareholder_turnover": 1.6,
+        "shareholder_turnover": 1.7,
         "turnover_score": 0
       }
     },
@@ -59517,7 +59517,7 @@
       "sector": "Industrials",
       "score": 63,
       "price": 17.86,
-      "market_cap": 434024640,
+      "market_cap": 435105344,
       "details": {
         "pb_ratio": 0.62,
         "pb_score": 30,
@@ -59562,7 +59562,7 @@
         "fcf_score": 15,
         "debt_to_equity": 163.7,
         "de_score": 0,
-        "shareholder_turnover": 3.3,
+        "shareholder_turnover": 3.2,
         "turnover_score": 3
       }
     },
@@ -59647,7 +59647,7 @@
         "fcf_score": 15,
         "debt_to_equity": 21.5,
         "de_score": 10,
-        "shareholder_turnover": 3.3,
+        "shareholder_turnover": 3.2,
         "turnover_score": 3
       }
     },
@@ -59797,7 +59797,7 @@
         "fcf_score": 15,
         "debt_to_equity": 73.2,
         "de_score": 6,
-        "shareholder_turnover": 1.0,
+        "shareholder_turnover": 0.9,
         "turnover_score": 0
       }
     },
@@ -59822,7 +59822,7 @@
         "fcf_score": 0,
         "debt_to_equity": 207.7,
         "de_score": 0,
-        "shareholder_turnover": 3.8,
+        "shareholder_turnover": 3.7,
         "turnover_score": 3
       }
     },
@@ -59947,6 +59947,36 @@
       }
     },
     {
+      "ticker": "DIN",
+      "name": "DINE BRANDS GLOBAL INC",
+      "sector": "Consumer Discretionary",
+      "score": 61,
+      "price": 36.64,
+      "market_cap": 450490624,
+      "details": {
+        "pb_ratio": -1.55,
+        "pb_score": 30,
+        "drop_from_high_pct": -7.7,
+        "drop_score": 0,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-09-30",
+            "yoy_growth_pct": 25.6
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": 3.0,
+        "analyst_score": 8,
+        "fcf": 25524500,
+        "fcf_score": 15,
+        "debt_to_equity": null,
+        "de_score": 0,
+        "shareholder_turnover": 3.0,
+        "turnover_score": 3
+      }
+    },
+    {
       "ticker": "BXC",
       "name": "BLUELINX HOLDINGS INC",
       "sector": "Industrials",
@@ -60032,7 +60062,7 @@
         "fcf_score": 15,
         "debt_to_equity": 90.1,
         "de_score": 3,
-        "shareholder_turnover": 0.6,
+        "shareholder_turnover": 0.5,
         "turnover_score": 0
       }
     },
@@ -60386,7 +60416,7 @@
       "details": {
         "pb_ratio": 0.66,
         "pb_score": 30,
-        "drop_from_high_pct": -22.2,
+        "drop_from_high_pct": -20.1,
         "drop_score": 0,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -60466,7 +60496,7 @@
       "details": {
         "pb_ratio": 1.09,
         "pb_score": 20,
-        "drop_from_high_pct": -50.2,
+        "drop_from_high_pct": -49.1,
         "drop_score": 15,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -60527,7 +60557,7 @@
         "fcf_score": 15,
         "debt_to_equity": 59.4,
         "de_score": 6,
-        "shareholder_turnover": 2.9,
+        "shareholder_turnover": 3.0,
         "turnover_score": 0
       }
     },
@@ -60932,7 +60962,7 @@
       "sector": "Information Technology",
       "score": 58,
       "price": 33.3,
-      "market_cap": 2421153536,
+      "market_cap": 2366550528,
       "details": {
         "pb_ratio": 1.45,
         "pb_score": 20,
@@ -61073,36 +61103,6 @@
         "debt_to_equity": 21.2,
         "de_score": 10,
         "shareholder_turnover": 0.9,
-        "turnover_score": 0
-      }
-    },
-    {
-      "ticker": "ACT",
-      "name": "ENACT HOLDINGS INC",
-      "sector": "Financials",
-      "score": 58,
-      "price": 45.17,
-      "market_cap": 6072735744,
-      "details": {
-        "pb_ratio": 1.18,
-        "pb_score": 20,
-        "drop_from_high_pct": -10.7,
-        "drop_score": 0,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-09-30",
-            "yoy_growth_pct": 0.5
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": 3.33,
-        "analyst_score": 8,
-        "fcf": 529592512,
-        "fcf_score": 15,
-        "debt_to_equity": 14.3,
-        "de_score": 10,
-        "shareholder_turnover": 1.1,
         "turnover_score": 0
       }
     },
@@ -61317,31 +61317,6 @@
       }
     },
     {
-      "ticker": "NRDS",
-      "name": "NERDWALLET INC CLASS A",
-      "sector": "Financials",
-      "score": 58,
-      "price": 8.21,
-      "market_cap": 520487488,
-      "details": {
-        "pb_ratio": 1.52,
-        "pb_score": 10,
-        "drop_from_high_pct": -49.4,
-        "drop_score": 15,
-        "revenue_growth_quarters": 0,
-        "revenue_growth_detail": [],
-        "revenue_score": 0,
-        "analyst_mean": 3.0,
-        "analyst_score": 8,
-        "fcf": 110600000,
-        "fcf_score": 15,
-        "debt_to_equity": 3.0,
-        "de_score": 10,
-        "shareholder_turnover": 1.8,
-        "turnover_score": 0
-      }
-    },
-    {
       "ticker": "VICI",
       "name": "VICI PPTYS INC",
       "sector": "Real Estate",
@@ -61512,7 +61487,7 @@
         "fcf_score": 15,
         "debt_to_equity": 31.5,
         "de_score": 6,
-        "shareholder_turnover": 0.7,
+        "shareholder_turnover": 0.6,
         "turnover_score": 0
       }
     },
@@ -61556,7 +61531,7 @@
       "details": {
         "pb_ratio": 0.75,
         "pb_score": 30,
-        "drop_from_high_pct": -1.6,
+        "drop_from_high_pct": -1.7,
         "drop_score": 0,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -61567,7 +61542,7 @@
         "fcf_score": 15,
         "debt_to_equity": 144.8,
         "de_score": 3,
-        "shareholder_turnover": 2.5,
+        "shareholder_turnover": 2.4,
         "turnover_score": 0
       }
     },
@@ -61806,7 +61781,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.0,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 6033250,
         "fcf_score": 15,
@@ -61897,7 +61872,7 @@
         "fcf_score": 0,
         "debt_to_equity": 37.8,
         "de_score": 6,
-        "shareholder_turnover": 1.1,
+        "shareholder_turnover": 1.0,
         "turnover_score": 0
       }
     },
@@ -62217,7 +62192,7 @@
         "fcf_score": 15,
         "debt_to_equity": 26.0,
         "de_score": 10,
-        "shareholder_turnover": 1.8,
+        "shareholder_turnover": 1.7,
         "turnover_score": 0
       }
     },
@@ -62241,7 +62216,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.0,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 450568512,
         "fcf_score": 15,
@@ -62367,7 +62342,7 @@
         "fcf_score": 15,
         "debt_to_equity": 9.9,
         "de_score": 10,
-        "shareholder_turnover": 0.8,
+        "shareholder_turnover": 0.7,
         "turnover_score": 0
       }
     },
@@ -62674,7 +62649,7 @@
         "fcf_score": 15,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 0.8,
+        "shareholder_turnover": 0.9,
         "turnover_score": 0
       }
     },
@@ -62764,36 +62739,6 @@
       }
     },
     {
-      "ticker": "MPT",
-      "name": "MEDICAL PROPERTIES TRUST REIT INC",
-      "sector": "Real Estate",
-      "score": 78,
-      "price": 1.85,
-      "market_cap": 1089464960,
-      "details": {
-        "pb_ratio": 0.24,
-        "pb_score": 30,
-        "drop_from_high_pct": -71.4,
-        "drop_score": 20,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-09-30",
-            "yoy_growth_pct": 11.4
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": 3.0,
-        "analyst_score": 8,
-        "fcf": 735235648,
-        "fcf_score": 15,
-        "debt_to_equity": 200.3,
-        "de_score": 0,
-        "shareholder_turnover": 2.3,
-        "turnover_score": 0
-      }
-    },
-    {
       "ticker": "CCOI",
       "name": "COGENT COMMUNICATIONS HOLDINGS INC",
       "sector": "Communication",
@@ -62869,7 +62814,7 @@
         "fcf_score": 15,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 3.1,
+        "shareholder_turnover": 3.2,
         "turnover_score": 3
       }
     },
@@ -62899,7 +62844,7 @@
         "fcf_score": 15,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 7.0,
+        "shareholder_turnover": 6.9,
         "turnover_score": 6
       }
     },
@@ -63076,31 +63021,6 @@
         "de_score": 6,
         "shareholder_turnover": 3.9,
         "turnover_score": 3
-      }
-    },
-    {
-      "ticker": "LUMN",
-      "name": "LUMEN TECHNOLOGIES INC",
-      "sector": "Communication",
-      "score": 73,
-      "price": 3.79,
-      "market_cap": 3907651840,
-      "details": {
-        "pb_ratio": -2.27,
-        "pb_score": 30,
-        "drop_from_high_pct": -66.5,
-        "drop_score": 20,
-        "revenue_growth_quarters": 0,
-        "revenue_growth_detail": [],
-        "revenue_score": 0,
-        "analyst_mean": 3.0,
-        "analyst_score": 8,
-        "fcf": 2263624960,
-        "fcf_score": 15,
-        "debt_to_equity": null,
-        "de_score": 0,
-        "shareholder_turnover": 1.0,
-        "turnover_score": 0
       }
     },
     {
@@ -63329,7 +63249,7 @@
         "fcf_score": 15,
         "debt_to_equity": 127.9,
         "de_score": 3,
-        "shareholder_turnover": 1.8,
+        "shareholder_turnover": 1.7,
         "turnover_score": 0
       }
     },
@@ -63473,7 +63393,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.6,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 288815392,
         "fcf_score": 15,
@@ -63509,7 +63429,67 @@
         "fcf_score": 15,
         "debt_to_equity": 50.4,
         "de_score": 6,
-        "shareholder_turnover": 1.4,
+        "shareholder_turnover": 1.3,
+        "turnover_score": 0
+      }
+    },
+    {
+      "ticker": "ASIX",
+      "name": "ADVANSIX INC",
+      "sector": "Materials",
+      "score": 71,
+      "price": 13.66,
+      "market_cap": 368937568,
+      "details": {
+        "pb_ratio": 0.47,
+        "pb_score": 30,
+        "drop_from_high_pct": -48.9,
+        "drop_score": 15,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-09-30",
+            "yoy_growth_pct": 20.2
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": null,
+        "analyst_score": 0,
+        "fcf": 30669376,
+        "fcf_score": 15,
+        "debt_to_equity": 52.3,
+        "de_score": 6,
+        "shareholder_turnover": 0.7,
+        "turnover_score": 0
+      }
+    },
+    {
+      "ticker": "MBUU",
+      "name": "MALIBU BOATS CLASS A INC",
+      "sector": "Consumer Discretionary",
+      "score": 71,
+      "price": 19.8,
+      "market_cap": 389135552,
+      "details": {
+        "pb_ratio": 0.73,
+        "pb_score": 30,
+        "drop_from_high_pct": -43.4,
+        "drop_score": 15,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-09-30",
+            "yoy_growth_pct": 30.4
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": 2.0,
+        "analyst_score": 0,
+        "fcf": 11947125,
+        "fcf_score": 15,
+        "debt_to_equity": 34.2,
+        "de_score": 6,
+        "shareholder_turnover": 0.9,
         "turnover_score": 0
       }
     }
