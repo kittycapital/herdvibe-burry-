@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29 01:14 UTC",
-  "updated_kst": "2026-11-29 10:14 KST",
+  "updated_at": "2026-11-30 02:04 UTC",
+  "updated_kst": "2026-11-30 11:04 KST",
   "total_screened": 1950,
   "burry_zone_count": 13,
   "watchlist_count": 210,
@@ -1965,7 +1965,7 @@
       "price": 8.145,
       "market_cap": 445985312,
       "details": {
-        "pb_ratio": -0.75,
+        "pb_ratio": -0.81,
         "pb_score": 30,
         "drop_from_high_pct": -39.4,
         "drop_score": 8,
@@ -7593,7 +7593,7 @@
       "sector": "Energy",
       "score": 53,
       "price": 12.08,
-      "market_cap": 448252544,
+      "market_cap": 448255456,
       "details": {
         "pb_ratio": 0.79,
         "pb_score": 30,
@@ -12507,7 +12507,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.28,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 344222240,
         "fcf_score": 15,
@@ -13263,7 +13263,7 @@
       "sector": "Information Technology",
       "score": 46,
       "price": 6.48,
-      "market_cap": 1138375168,
+      "market_cap": 1138109440,
       "details": {
         "pb_ratio": 1.61,
         "pb_score": 10,
@@ -14393,7 +14393,7 @@
       "sector": "Consumer Discretionary",
       "score": 45,
       "price": 16.21,
-      "market_cap": 2893655552,
+      "market_cap": 2839603712,
       "details": {
         "pb_ratio": 1.32,
         "pb_score": 20,
@@ -15722,7 +15722,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.36,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 137574752,
         "fcf_score": 15,
@@ -15777,7 +15777,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.0,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 77017376,
         "fcf_score": 15,
@@ -20057,7 +20057,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 2.88,
         "analyst_score": 0,
         "fcf": 87283872,
         "fcf_score": 15,
@@ -26407,7 +26407,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.52,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 815705728,
         "fcf_score": 15,
@@ -26487,7 +26487,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.33,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 468638368,
         "fcf_score": 15,
@@ -26967,7 +26967,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.33,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 168646624,
         "fcf_score": 15,
@@ -27275,7 +27275,7 @@
       "price": 4.17,
       "market_cap": 1296294912,
       "details": {
-        "pb_ratio": 1.34,
+        "pb_ratio": 1.39,
         "pb_score": 20,
         "drop_from_high_pct": -37.3,
         "drop_score": 8,
@@ -31487,7 +31487,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.67,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 140477376,
         "fcf_score": 15,
@@ -34842,7 +34842,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.62,
+        "analyst_mean": 1.66,
         "analyst_score": 0,
         "fcf": 4192624896,
         "fcf_score": 15,
@@ -37080,7 +37080,7 @@
       "price": 239.49,
       "market_cap": 39307116544,
       "details": {
-        "pb_ratio": 15.03,
+        "pb_ratio": 13.98,
         "pb_score": 0,
         "drop_from_high_pct": -10.6,
         "drop_score": 0,
@@ -39517,7 +39517,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.2,
+        "analyst_mean": 2.22,
         "analyst_score": 0,
         "fcf": 5210999808,
         "fcf_score": 15,
@@ -45420,7 +45420,7 @@
       "price": 100.51,
       "market_cap": 12693111808,
       "details": {
-        "pb_ratio": 5.78,
+        "pb_ratio": 5.27,
         "pb_score": 0,
         "drop_from_high_pct": -11.3,
         "drop_score": 0,
@@ -49075,7 +49075,7 @@
       "price": 58.01,
       "market_cap": 15281340416,
       "details": {
-        "pb_ratio": 4.39,
+        "pb_ratio": 4.38,
         "pb_score": 0,
         "drop_from_high_pct": -7.4,
         "drop_score": 0,
@@ -50418,7 +50418,7 @@
       "sector": "Communication",
       "score": 20,
       "price": 7.33,
-      "market_cap": 863667904,
+      "market_cap": 853051648,
       "details": {
         "pb_ratio": 2.36,
         "pb_score": 0,
@@ -51415,7 +51415,7 @@
       "price": 84.19,
       "market_cap": 10844519424,
       "details": {
-        "pb_ratio": 4.94,
+        "pb_ratio": 4.72,
         "pb_score": 0,
         "drop_from_high_pct": -22.8,
         "drop_score": 0,
@@ -52120,7 +52120,7 @@
       "price": 44.41,
       "market_cap": 2287663104,
       "details": {
-        "pb_ratio": 4.6,
+        "pb_ratio": 4.3,
         "pb_score": 0,
         "drop_from_high_pct": -24.1,
         "drop_score": 0,
@@ -52451,7 +52451,7 @@
         "analyst_score": 0,
         "fcf": -797589376,
         "fcf_score": 0,
-        "debt_to_equity": 176.0,
+        "debt_to_equity": 180.7,
         "de_score": 0,
         "shareholder_turnover": 0.5,
         "turnover_score": 0
@@ -54142,7 +54142,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.89,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": -1345597568,
         "fcf_score": 0,
@@ -54312,7 +54312,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 2.11,
         "analyst_score": 0,
         "fcf": -69014128,
         "fcf_score": 0,
@@ -58249,7 +58249,7 @@
       "price": 8.145,
       "market_cap": 445985312,
       "details": {
-        "pb_ratio": -0.75,
+        "pb_ratio": -0.81,
         "pb_score": 30,
         "drop_from_high_pct": -39.4,
         "drop_score": 8,
