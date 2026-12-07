@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06 01:38 UTC",
-  "updated_kst": "2026-12-06 10:38 KST",
+  "updated_at": "2026-12-07 01:50 UTC",
+  "updated_kst": "2026-12-07 10:50 KST",
   "total_screened": 1949,
   "burry_zone_count": 13,
   "watchlist_count": 210,
@@ -388,7 +388,7 @@
         "fcf_score": 15,
         "debt_to_equity": 79.2,
         "de_score": 6,
-        "shareholder_turnover": 1.7,
+        "shareholder_turnover": 1.8,
         "turnover_score": 0
       }
     },
@@ -3158,7 +3158,7 @@
         "fcf_score": 15,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 4.0,
+        "shareholder_turnover": 4.1,
         "turnover_score": 3
       }
     },
@@ -7548,7 +7548,7 @@
         "fcf_score": 15,
         "debt_to_equity": 113.6,
         "de_score": 3,
-        "shareholder_turnover": 1.0,
+        "shareholder_turnover": 0.9,
         "turnover_score": 0
       }
     },
@@ -8652,7 +8652,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 1.57,
         "analyst_score": 0,
         "fcf": 1583734400,
         "fcf_score": 15,
@@ -9674,6 +9674,36 @@
         "debt_to_equity": null,
         "de_score": 0,
         "shareholder_turnover": 1.5,
+        "turnover_score": 0
+      }
+    },
+    {
+      "ticker": "AMBA",
+      "name": "AMBARELLA INC",
+      "sector": "Information Technology",
+      "score": 50,
+      "price": 35.47,
+      "market_cap": 1579484928,
+      "details": {
+        "pb_ratio": 2.49,
+        "pb_score": 0,
+        "drop_from_high_pct": -63.2,
+        "drop_score": 20,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-07-31",
+            "yoy_growth_pct": 16.4
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": 2.43,
+        "analyst_score": 0,
+        "fcf": 16200250,
+        "fcf_score": 15,
+        "debt_to_equity": 2.0,
+        "de_score": 10,
+        "shareholder_turnover": 2.8,
         "turnover_score": 0
       }
     },
@@ -11063,7 +11093,7 @@
         "fcf_score": 0,
         "debt_to_equity": 37.8,
         "de_score": 6,
-        "shareholder_turnover": 1.1,
+        "shareholder_turnover": 0.9,
         "turnover_score": 0
       }
     },
@@ -11239,6 +11269,31 @@
         "debt_to_equity": 9.9,
         "de_score": 10,
         "shareholder_turnover": 0.8,
+        "turnover_score": 0
+      }
+    },
+    {
+      "ticker": "PVH",
+      "name": "PVH CORP",
+      "sector": "Consumer Discretionary",
+      "score": 48,
+      "price": 97.81,
+      "market_cap": 4274299648,
+      "details": {
+        "pb_ratio": 0.94,
+        "pb_score": 30,
+        "drop_from_high_pct": -2.9,
+        "drop_score": 0,
+        "revenue_growth_quarters": 0,
+        "revenue_growth_detail": [],
+        "revenue_score": 0,
+        "analyst_mean": 2.5,
+        "analyst_score": 0,
+        "fcf": 506512512,
+        "fcf_score": 15,
+        "debt_to_equity": 86.4,
+        "de_score": 3,
+        "shareholder_turnover": 1.3,
         "turnover_score": 0
       }
     },
@@ -17182,7 +17237,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 1.95,
         "analyst_score": 0,
         "fcf": 1760697728,
         "fcf_score": 15,
@@ -17763,7 +17818,7 @@
         "fcf_score": 15,
         "debt_to_equity": 72.0,
         "de_score": 6,
-        "shareholder_turnover": 1.4,
+        "shareholder_turnover": 1.3,
         "turnover_score": 0
       }
     },
@@ -17825,7 +17880,7 @@
       "price": 28.88,
       "market_cap": 312485984,
       "details": {
-        "pb_ratio": 0.55,
+        "pb_ratio": 0.53,
         "pb_score": 30,
         "drop_from_high_pct": -33.8,
         "drop_score": 8,
@@ -18287,8 +18342,8 @@
       "name": "PEGASYSTEMS INC",
       "sector": "Information Technology",
       "score": 40,
-      "price": 29.25,
-      "market_cap": 4787159040,
+      "price": 29.247,
+      "market_cap": 4786668032,
       "details": {
         "pb_ratio": 8.71,
         "pb_score": 0,
@@ -18414,7 +18469,7 @@
         "revenue_score": 0,
         "analyst_mean": 4.0,
         "analyst_score": 15,
-        "fcf": 342419008,
+        "fcf": 343580864,
         "fcf_score": 15,
         "debt_to_equity": 20.4,
         "de_score": 10,
@@ -19032,7 +19087,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.33,
+        "analyst_mean": 1.35,
         "analyst_score": 0,
         "fcf": 7357125120,
         "fcf_score": 15,
@@ -21278,7 +21333,7 @@
         "fcf_score": 0,
         "debt_to_equity": 15.1,
         "de_score": 10,
-        "shareholder_turnover": 0.7,
+        "shareholder_turnover": 0.8,
         "turnover_score": 0
       }
     },
@@ -22253,6 +22308,31 @@
       }
     },
     {
+      "ticker": "AEO",
+      "name": "AMERICAN EAGLE OUTFITTERS INC",
+      "sector": "Consumer Discretionary",
+      "score": 36,
+      "price": 20.95,
+      "market_cap": 3510661376,
+      "details": {
+        "pb_ratio": 1.95,
+        "pb_score": 10,
+        "drop_from_high_pct": -26.4,
+        "drop_score": 8,
+        "revenue_growth_quarters": 0,
+        "revenue_growth_detail": [],
+        "revenue_score": 0,
+        "analyst_mean": 2.93,
+        "analyst_score": 0,
+        "fcf": 176728752,
+        "fcf_score": 15,
+        "debt_to_equity": 106.0,
+        "de_score": 3,
+        "shareholder_turnover": 2.5,
+        "turnover_score": 0
+      }
+    },
+    {
       "ticker": "AVNT",
       "name": "AVIENT CORP",
       "sector": "Materials",
@@ -22928,7 +23008,7 @@
         "fcf_score": 15,
         "debt_to_equity": 183.1,
         "de_score": 0,
-        "shareholder_turnover": 2.9,
+        "shareholder_turnover": 3.0,
         "turnover_score": 0
       }
     },
@@ -23464,36 +23544,6 @@
         "debt_to_equity": null,
         "de_score": 0,
         "shareholder_turnover": 0.7,
-        "turnover_score": 0
-      }
-    },
-    {
-      "ticker": "AMBA",
-      "name": "AMBARELLA INC",
-      "sector": "Information Technology",
-      "score": 35,
-      "price": 35.47,
-      "market_cap": 1565680384,
-      "details": {
-        "pb_ratio": 2.52,
-        "pb_score": 0,
-        "drop_from_high_pct": -63.2,
-        "drop_score": 20,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-07-31",
-            "yoy_growth_pct": 16.4
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": 2.43,
-        "analyst_score": 0,
-        "fcf": null,
-        "fcf_score": 0,
-        "debt_to_equity": 2.0,
-        "de_score": 10,
-        "shareholder_turnover": 2.8,
         "turnover_score": 0
       }
     },
@@ -25998,7 +26048,7 @@
         "fcf_score": 15,
         "debt_to_equity": 32.8,
         "de_score": 6,
-        "shareholder_turnover": 0.5,
+        "shareholder_turnover": 0.6,
         "turnover_score": 0
       }
     },
@@ -26504,31 +26554,6 @@
         "debt_to_equity": 179.3,
         "de_score": 0,
         "shareholder_turnover": 2.3,
-        "turnover_score": 0
-      }
-    },
-    {
-      "ticker": "PVH",
-      "name": "PVH CORP",
-      "sector": "Consumer Discretionary",
-      "score": 33,
-      "price": 97.81,
-      "market_cap": 4274299648,
-      "details": {
-        "pb_ratio": 0.94,
-        "pb_score": 30,
-        "drop_from_high_pct": -2.9,
-        "drop_score": 0,
-        "revenue_growth_quarters": 0,
-        "revenue_growth_detail": [],
-        "revenue_score": 0,
-        "analyst_mean": 2.5,
-        "analyst_score": 0,
-        "fcf": null,
-        "fcf_score": 0,
-        "debt_to_equity": 86.4,
-        "de_score": 3,
-        "shareholder_turnover": 1.2,
         "turnover_score": 0
       }
     },
@@ -29485,7 +29510,7 @@
       "price": 274.73,
       "market_cap": 44481220608,
       "details": {
-        "pb_ratio": 5.5,
+        "pb_ratio": 5.53,
         "pb_score": 0,
         "drop_from_high_pct": -15.7,
         "drop_score": 0,
@@ -32087,7 +32112,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 1.0,
         "analyst_score": 0,
         "fcf": 55035500,
         "fcf_score": 15,
@@ -32583,7 +32608,7 @@
         "fcf_score": 15,
         "debt_to_equity": 10.4,
         "de_score": 10,
-        "shareholder_turnover": 2.4,
+        "shareholder_turnover": 2.3,
         "turnover_score": 0
       }
     },
@@ -34077,12 +34102,12 @@
       "name": "CLOVER HEALTH INVESTMENTS CORP CLA",
       "sector": "Health Care",
       "score": 28,
-      "price": 4.06,
-      "market_cap": 2173808384,
+      "price": 4.053,
+      "market_cap": 2170060288,
       "details": {
-        "pb_ratio": 5.54,
+        "pb_ratio": 5.53,
         "pb_score": 0,
-        "drop_from_high_pct": -27.4,
+        "drop_from_high_pct": -27.5,
         "drop_score": 8,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -36599,36 +36624,6 @@
         "debt_to_equity": 41.1,
         "de_score": 6,
         "shareholder_turnover": 1.0,
-        "turnover_score": 0
-      }
-    },
-    {
-      "ticker": "SITM",
-      "name": "SITIME CORP",
-      "sector": "Information Technology",
-      "score": 26,
-      "price": 424.31,
-      "market_cap": 38454874112,
-      "details": {
-        "pb_ratio": 3.67,
-        "pb_score": 0,
-        "drop_from_high_pct": -52.9,
-        "drop_score": 15,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-09-30",
-            "yoy_growth_pct": 272.1
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": 1.33,
-        "analyst_score": 0,
-        "fcf": -4210875,
-        "fcf_score": 0,
-        "debt_to_equity": 38.1,
-        "de_score": 6,
-        "shareholder_turnover": 1.7,
         "turnover_score": 0
       }
     },
@@ -39634,9 +39629,9 @@
         "revenue_score": 5,
         "analyst_mean": 1.29,
         "analyst_score": 0,
-        "fcf": 46271752,
+        "fcf": 41399752,
         "fcf_score": 15,
-        "debt_to_equity": 51.4,
+        "debt_to_equity": 55.8,
         "de_score": 6,
         "shareholder_turnover": 0.9,
         "turnover_score": 0
@@ -48223,31 +48218,6 @@
       }
     },
     {
-      "ticker": "AEO",
-      "name": "AMERICAN EAGLE OUTFITTERS INC",
-      "sector": "Consumer Discretionary",
-      "score": 21,
-      "price": 20.95,
-      "market_cap": 3510661376,
-      "details": {
-        "pb_ratio": 1.95,
-        "pb_score": 10,
-        "drop_from_high_pct": -26.4,
-        "drop_score": 8,
-        "revenue_growth_quarters": 0,
-        "revenue_growth_detail": [],
-        "revenue_score": 0,
-        "analyst_mean": 2.93,
-        "analyst_score": 0,
-        "fcf": null,
-        "fcf_score": 0,
-        "debt_to_equity": 106.0,
-        "de_score": 3,
-        "shareholder_turnover": 2.5,
-        "turnover_score": 0
-      }
-    },
-    {
       "ticker": "MMS",
       "name": "MAXIMUS INC",
       "sector": "Industrials",
@@ -48268,7 +48238,7 @@
         "fcf_score": 0,
         "debt_to_equity": 92.1,
         "de_score": 3,
-        "shareholder_turnover": 0.8,
+        "shareholder_turnover": 0.9,
         "turnover_score": 0
       }
     },
@@ -48587,7 +48557,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.92,
+        "analyst_mean": 1.96,
         "analyst_score": 0,
         "fcf": 3985125120,
         "fcf_score": 15,
@@ -49417,7 +49387,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 2.18,
         "analyst_score": 0,
         "fcf": 1811250048,
         "fcf_score": 15,
@@ -52008,9 +51978,9 @@
       "sector": "Consumer Discretionary",
       "score": 18,
       "price": 184.17,
-      "market_cap": 7815138816,
+      "market_cap": 7683557376,
       "details": {
-        "pb_ratio": 5.45,
+        "pb_ratio": 5.37,
         "pb_score": 0,
         "drop_from_high_pct": -4.8,
         "drop_score": 0,
@@ -52019,11 +51989,11 @@
         "revenue_score": 0,
         "analyst_mean": 2.13,
         "analyst_score": 0,
-        "fcf": 416018368,
+        "fcf": 515257760,
         "fcf_score": 15,
         "debt_to_equity": 87.4,
         "de_score": 3,
-        "shareholder_turnover": 2.1,
+        "shareholder_turnover": 2.2,
         "turnover_score": 0
       }
     },
@@ -52158,7 +52128,7 @@
         "fcf_score": 0,
         "debt_to_equity": 8.2,
         "de_score": 10,
-        "shareholder_turnover": 0.9,
+        "shareholder_turnover": 1.0,
         "turnover_score": 0
       }
     },
@@ -52260,6 +52230,36 @@
         "de_score": 3,
         "shareholder_turnover": 0.5,
         "turnover_score": 0
+      }
+    },
+    {
+      "ticker": "SITM",
+      "name": "SITIME CORP",
+      "sector": "Information Technology",
+      "score": 17,
+      "price": 424.31,
+      "market_cap": 38454874112,
+      "details": {
+        "pb_ratio": 3.67,
+        "pb_score": 0,
+        "drop_from_high_pct": -5.4,
+        "drop_score": 0,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-09-30",
+            "yoy_growth_pct": 272.1
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": 1.33,
+        "analyst_score": 0,
+        "fcf": -4210875,
+        "fcf_score": 0,
+        "debt_to_equity": 38.1,
+        "de_score": 6,
+        "shareholder_turnover": 5.2,
+        "turnover_score": 6
       }
     },
     {
@@ -55998,7 +55998,7 @@
         "fcf_score": 0,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 0.5,
+        "shareholder_turnover": 0.4,
         "turnover_score": 0
       }
     },
@@ -56642,7 +56642,7 @@
         "fcf_score": 15,
         "debt_to_equity": 79.2,
         "de_score": 6,
-        "shareholder_turnover": 1.7,
+        "shareholder_turnover": 1.8,
         "turnover_score": 0
       }
     },
@@ -59412,7 +59412,7 @@
         "fcf_score": 15,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 4.0,
+        "shareholder_turnover": 4.1,
         "turnover_score": 3
       }
     },
@@ -62974,7 +62974,7 @@
         "fcf_score": 15,
         "debt_to_equity": 79.2,
         "de_score": 6,
-        "shareholder_turnover": 1.7,
+        "shareholder_turnover": 1.8,
         "turnover_score": 0
       }
     },
