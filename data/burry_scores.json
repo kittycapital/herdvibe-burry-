@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-13 08:33 UTC",
-  "updated_kst": "2026-12-13 17:33 KST",
-  "total_screened": 1949,
+  "updated_at": "2026-12-14 09:03 UTC",
+  "updated_kst": "2026-12-14 18:03 KST",
+  "total_screened": 1951,
   "burry_zone_count": 21,
   "watchlist_count": 248,
   "failed_count": 0,
@@ -358,7 +358,7 @@
       "sector": "Materials",
       "score": 78,
       "price": 2.44,
-      "market_cap": 137588304,
+      "market_cap": 137915392,
       "details": {
         "pb_ratio": 0.35,
         "pb_score": 30,
@@ -2148,7 +2148,7 @@
       "sector": "Energy",
       "score": 67,
       "price": 27.44,
-      "market_cap": 3933512192,
+      "market_cap": 3934377984,
       "details": {
         "pb_ratio": 0.73,
         "pb_score": 30,
@@ -4183,7 +4183,7 @@
       "sector": "Industrials",
       "score": 61,
       "price": 24.72,
-      "market_cap": 1482635264,
+      "market_cap": 1481966848,
       "details": {
         "pb_ratio": 1.09,
         "pb_score": 20,
@@ -4233,7 +4233,7 @@
         "fcf_score": 15,
         "debt_to_equity": 76.9,
         "de_score": 6,
-        "shareholder_turnover": 2.0,
+        "shareholder_turnover": 2.2,
         "turnover_score": 0
       }
     },
@@ -4464,7 +4464,7 @@
         "revenue_score": 5,
         "analyst_mean": 1.0,
         "analyst_score": 0,
-        "fcf": 79023624,
+        "fcf": 74585128,
         "fcf_score": 15,
         "debt_to_equity": 107.6,
         "de_score": 3,
@@ -4585,6 +4585,36 @@
         "de_score": 6,
         "shareholder_turnover": 0.8,
         "turnover_score": 0
+      }
+    },
+    {
+      "ticker": "KRUS",
+      "name": "KURA SUSHI USA INC",
+      "sector": "Consumer Discretionary",
+      "score": 61,
+      "price": 18.82,
+      "market_cap": 228733472,
+      "details": {
+        "pb_ratio": 0.99,
+        "pb_score": 30,
+        "drop_from_high_pct": -76.7,
+        "drop_score": 20,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-08-31",
+            "yoy_growth_pct": 13.3
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": null,
+        "analyst_score": 0,
+        "fcf": -33458624,
+        "fcf_score": 0,
+        "debt_to_equity": 93.3,
+        "de_score": 3,
+        "shareholder_turnover": 3.1,
+        "turnover_score": 3
       }
     },
     {
@@ -4853,7 +4883,7 @@
       "sector": "Financials",
       "score": 60,
       "price": 2.32,
-      "market_cap": 298222880,
+      "market_cap": 297452064,
       "details": {
         "pb_ratio": 0.24,
         "pb_score": 30,
@@ -4878,7 +4908,7 @@
       "sector": "Information Technology",
       "score": 60,
       "price": 47.83,
-      "market_cap": 636186880,
+      "market_cap": 637116160,
       "details": {
         "pb_ratio": 1.91,
         "pb_score": 10,
@@ -6283,7 +6313,7 @@
       "sector": "Industrials",
       "score": 58,
       "price": 11.62,
-      "market_cap": 948908608,
+      "market_cap": 948065728,
       "details": {
         "pb_ratio": 1.24,
         "pb_score": 20,
@@ -6544,36 +6574,6 @@
         "debt_to_equity": 145.8,
         "de_score": 3,
         "shareholder_turnover": 0.9,
-        "turnover_score": 0
-      }
-    },
-    {
-      "ticker": "KRUS",
-      "name": "KURA SUSHI USA INC",
-      "sector": "Consumer Discretionary",
-      "score": 58,
-      "price": 18.82,
-      "market_cap": 228733472,
-      "details": {
-        "pb_ratio": 0.99,
-        "pb_score": 30,
-        "drop_from_high_pct": -76.7,
-        "drop_score": 20,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-08-31",
-            "yoy_growth_pct": 13.3
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": null,
-        "analyst_score": 0,
-        "fcf": -33458624,
-        "fcf_score": 0,
-        "debt_to_equity": 93.3,
-        "de_score": 3,
-        "shareholder_turnover": 3.0,
         "turnover_score": 0
       }
     },
@@ -6950,7 +6950,7 @@
       "price": 20.37,
       "market_cap": 244078112,
       "details": {
-        "pb_ratio": 1.61,
+        "pb_ratio": 1.65,
         "pb_score": 10,
         "drop_from_high_pct": -71.8,
         "drop_score": 20,
@@ -8158,6 +8158,36 @@
       }
     },
     {
+      "ticker": "HVT",
+      "name": "HAVERTY FURNITURE COMPANIES INC",
+      "sector": "Consumer Discretionary",
+      "score": 54,
+      "price": 22.43,
+      "market_cap": 361018784,
+      "details": {
+        "pb_ratio": 1.17,
+        "pb_score": 20,
+        "drop_from_high_pct": -26.7,
+        "drop_score": 8,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-09-30",
+            "yoy_growth_pct": 8.0
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": null,
+        "analyst_score": 0,
+        "fcf": 22045624,
+        "fcf_score": 15,
+        "debt_to_equity": 78.2,
+        "de_score": 6,
+        "shareholder_turnover": 0.5,
+        "turnover_score": 0
+      }
+    },
+    {
       "ticker": "REPX",
       "name": "RILEY EXPLORATION PERMIAN INC",
       "sector": "Energy",
@@ -8423,7 +8453,7 @@
         "revenue_growth_detail": [
           {
             "quarter": "2026-09-30",
-            "yoy_growth_pct": 12.1
+            "yoy_growth_pct": 45.6
           }
         ],
         "revenue_score": 5,
@@ -8599,6 +8629,31 @@
         "debt_to_equity": 203.2,
         "de_score": 0,
         "shareholder_turnover": 1.5,
+        "turnover_score": 0
+      }
+    },
+    {
+      "ticker": "MCY",
+      "name": "MERCURY GENERAL CORP",
+      "sector": "Financials",
+      "score": 53,
+      "price": 74.81,
+      "market_cap": 4143623168,
+      "details": {
+        "pb_ratio": 1.48,
+        "pb_score": 20,
+        "drop_from_high_pct": -33.8,
+        "drop_score": 8,
+        "revenue_growth_quarters": 0,
+        "revenue_growth_detail": [],
+        "revenue_score": 0,
+        "analyst_mean": null,
+        "analyst_score": 0,
+        "fcf": 1035238400,
+        "fcf_score": 15,
+        "debt_to_equity": 20.9,
+        "de_score": 10,
+        "shareholder_turnover": 0.7,
         "turnover_score": 0
       }
     },
@@ -9143,7 +9198,7 @@
       "sector": "Consumer Discretionary",
       "score": 53,
       "price": 27.17,
-      "market_cap": 207701072,
+      "market_cap": 207891248,
       "details": {
         "pb_ratio": 0.88,
         "pb_score": 30,
@@ -11328,6 +11383,36 @@
       }
     },
     {
+      "ticker": "WMK",
+      "name": "WEIS MARKETS INC",
+      "sector": "Consumer Staples",
+      "score": 50,
+      "price": 73.08,
+      "market_cap": 1808335104,
+      "details": {
+        "pb_ratio": 1.3,
+        "pb_score": 20,
+        "drop_from_high_pct": -12.8,
+        "drop_score": 0,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-09-30",
+            "yoy_growth_pct": 2.1
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": null,
+        "analyst_score": 0,
+        "fcf": 61900624,
+        "fcf_score": 15,
+        "debt_to_equity": 12.0,
+        "de_score": 10,
+        "shareholder_turnover": 0.8,
+        "turnover_score": 0
+      }
+    },
+    {
       "ticker": "AIP",
       "name": "ARTERIS INC",
       "sector": "Information Technology",
@@ -11598,7 +11683,7 @@
       "sector": "Energy",
       "score": 50,
       "price": 17.99,
-      "market_cap": 734925184,
+      "market_cap": 734039040,
       "details": {
         "pb_ratio": 1.07,
         "pb_score": 20,
@@ -12130,7 +12215,7 @@
       "price": 60.74,
       "market_cap": 11372289024,
       "details": {
-        "pb_ratio": 1.39,
+        "pb_ratio": 1.37,
         "pb_score": 20,
         "drop_from_high_pct": -28.6,
         "drop_score": 8,
@@ -12142,6 +12227,31 @@
         "fcf": 240912496,
         "fcf_score": 15,
         "debt_to_equity": 37.0,
+        "de_score": 6,
+        "shareholder_turnover": 1.2,
+        "turnover_score": 0
+      }
+    },
+    {
+      "ticker": "GME",
+      "name": "GAMESTOP CORP CLASS A",
+      "sector": "Consumer Discretionary",
+      "score": 49,
+      "price": 20.8,
+      "market_cap": 10501610496,
+      "details": {
+        "pb_ratio": 1.37,
+        "pb_score": 20,
+        "drop_from_high_pct": -26.5,
+        "drop_score": 8,
+        "revenue_growth_quarters": 0,
+        "revenue_growth_detail": [],
+        "revenue_score": 0,
+        "analyst_mean": 1.5,
+        "analyst_score": 0,
+        "fcf": 417924992,
+        "fcf_score": 15,
+        "debt_to_equity": 38.6,
         "de_score": 6,
         "shareholder_turnover": 1.2,
         "turnover_score": 0
@@ -12489,31 +12599,6 @@
         "debt_to_equity": 79.2,
         "de_score": 6,
         "shareholder_turnover": 0.1,
-        "turnover_score": 0
-      }
-    },
-    {
-      "ticker": "HVT",
-      "name": "HAVERTY FURNITURE COMPANIES INC",
-      "sector": "Consumer Discretionary",
-      "score": 49,
-      "price": 22.43,
-      "market_cap": 349765024,
-      "details": {
-        "pb_ratio": 1.17,
-        "pb_score": 20,
-        "drop_from_high_pct": -26.7,
-        "drop_score": 8,
-        "revenue_growth_quarters": 0,
-        "revenue_growth_detail": [],
-        "revenue_score": 0,
-        "analyst_mean": null,
-        "analyst_score": 0,
-        "fcf": 22045624,
-        "fcf_score": 15,
-        "debt_to_equity": 78.2,
-        "de_score": 6,
-        "shareholder_turnover": 0.5,
         "turnover_score": 0
       }
     },
@@ -12930,7 +13015,7 @@
       "price": 466.0,
       "market_cap": 7278664192,
       "details": {
-        "pb_ratio": 3.23,
+        "pb_ratio": 3.24,
         "pb_score": 0,
         "drop_from_high_pct": -35.9,
         "drop_score": 8,
@@ -14525,7 +14610,7 @@
       "price": 309.87,
       "market_cap": 245912027136,
       "details": {
-        "pb_ratio": 9.41,
+        "pb_ratio": 9.38,
         "pb_score": 0,
         "drop_from_high_pct": -58.1,
         "drop_score": 15,
@@ -14539,9 +14624,9 @@
         "revenue_score": 5,
         "analyst_mean": 1.45,
         "analyst_score": 0,
-        "fcf": 2520250112,
+        "fcf": 2394249984,
         "fcf_score": 15,
-        "debt_to_equity": 25.0,
+        "debt_to_equity": 28.0,
         "de_score": 10,
         "shareholder_turnover": 0.6,
         "turnover_score": 0
@@ -14640,7 +14725,7 @@
       "price": 148.86,
       "market_cap": 133970722816,
       "details": {
-        "pb_ratio": 6.86,
+        "pb_ratio": 8.82,
         "pb_score": 0,
         "drop_from_high_pct": -54.9,
         "drop_score": 15,
@@ -15148,7 +15233,7 @@
         "revenue_growth_detail": [
           {
             "quarter": "2026-09-30",
-            "yoy_growth_pct": 4.2
+            "yoy_growth_pct": 3.5
           }
         ],
         "revenue_score": 5,
@@ -15980,7 +16065,7 @@
       "price": 8.56,
       "market_cap": 404882336,
       "details": {
-        "pb_ratio": 2.41,
+        "pb_ratio": 2.43,
         "pb_score": 0,
         "drop_from_high_pct": -59.2,
         "drop_score": 15,
@@ -16008,7 +16093,7 @@
       "sector": "Consumer Staples",
       "score": 45,
       "price": 35.19,
-      "market_cap": 3294322432,
+      "market_cap": 3294209792,
       "details": {
         "pb_ratio": 8.19,
         "pb_score": 0,
@@ -16258,31 +16343,6 @@
       }
     },
     {
-      "ticker": "JOUT",
-      "name": "JOHNSON OUTDOORS INC CLASS A",
-      "sector": "Consumer Discretionary",
-      "score": 45,
-      "price": 30.375,
-      "market_cap": 318319968,
-      "details": {
-        "pb_ratio": 0.73,
-        "pb_score": 30,
-        "drop_from_high_pct": -43.3,
-        "drop_score": 15,
-        "revenue_growth_quarters": 0,
-        "revenue_growth_detail": [],
-        "revenue_score": 0,
-        "analyst_mean": 0.0,
-        "analyst_score": 0,
-        "fcf": null,
-        "fcf_score": 0,
-        "debt_to_equity": null,
-        "de_score": 0,
-        "shareholder_turnover": 0.4,
-        "turnover_score": 0
-      }
-    },
-    {
       "ticker": "BOC",
       "name": "BOSTON OMAHA CORP CLASS A",
       "sector": "Communication",
@@ -16508,7 +16568,7 @@
         "fcf_score": 15,
         "debt_to_equity": 125.0,
         "de_score": 3,
-        "shareholder_turnover": 3.8,
+        "shareholder_turnover": 3.7,
         "turnover_score": 3
       }
     },
@@ -16880,7 +16940,7 @@
       "price": 243.01,
       "market_cap": 34446938112,
       "details": {
-        "pb_ratio": 11.28,
+        "pb_ratio": 10.99,
         "pb_score": 0,
         "drop_from_high_pct": -61.9,
         "drop_score": 20,
@@ -16894,9 +16954,9 @@
         "revenue_score": 5,
         "analyst_mean": 1.67,
         "analyst_score": 0,
-        "fcf": 356370112,
+        "fcf": 350984128,
         "fcf_score": 15,
-        "debt_to_equity": 104.6,
+        "debt_to_equity": 105.8,
         "de_score": 3,
         "shareholder_turnover": 1.4,
         "turnover_score": 0
@@ -16947,7 +17007,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.81,
+        "analyst_mean": 1.76,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -18108,7 +18168,7 @@
         "revenue_growth_detail": [
           {
             "quarter": "2026-09-30",
-            "yoy_growth_pct": 59.2
+            "yoy_growth_pct": 18.4
           }
         ],
         "revenue_score": 5,
@@ -18228,7 +18288,7 @@
         "revenue_growth_detail": [
           {
             "quarter": "2026-09-30",
-            "yoy_growth_pct": 10.3
+            "yoy_growth_pct": 7.2
           }
         ],
         "revenue_score": 5,
@@ -18318,7 +18378,7 @@
         "revenue_growth_detail": [
           {
             "quarter": "2026-09-30",
-            "yoy_growth_pct": 12.6
+            "yoy_growth_pct": 3.7
           }
         ],
         "revenue_score": 5,
@@ -19653,7 +19713,7 @@
         "revenue_growth_detail": [
           {
             "quarter": "2026-09-30",
-            "yoy_growth_pct": 2.4
+            "yoy_growth_pct": 6.0
           }
         ],
         "revenue_score": 5,
@@ -20538,31 +20598,6 @@
       }
     },
     {
-      "ticker": "GME",
-      "name": "GAMESTOP CORP CLASS A",
-      "sector": "Consumer Discretionary",
-      "score": 39,
-      "price": 20.8,
-      "market_cap": 10501610496,
-      "details": {
-        "pb_ratio": 1.52,
-        "pb_score": 10,
-        "drop_from_high_pct": -26.5,
-        "drop_score": 8,
-        "revenue_growth_quarters": 0,
-        "revenue_growth_detail": [],
-        "revenue_score": 0,
-        "analyst_mean": 1.5,
-        "analyst_score": 0,
-        "fcf": 417924992,
-        "fcf_score": 15,
-        "debt_to_equity": 38.6,
-        "de_score": 6,
-        "shareholder_turnover": 1.2,
-        "turnover_score": 0
-      }
-    },
-    {
       "ticker": "AGCO",
       "name": "AGCO CORP",
       "sector": "Industrials",
@@ -21190,7 +21225,7 @@
       "price": 105.23,
       "market_cap": 35211554816,
       "details": {
-        "pb_ratio": 20.75,
+        "pb_ratio": 20.8,
         "pb_score": 0,
         "drop_from_high_pct": -33.2,
         "drop_score": 8,
@@ -22687,7 +22722,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 1.2,
         "analyst_score": 0,
         "fcf": 51229124,
         "fcf_score": 15,
@@ -23080,7 +23115,7 @@
       "price": 7.66,
       "market_cap": 1772941696,
       "details": {
-        "pb_ratio": 11.82,
+        "pb_ratio": 18.28,
         "pb_score": 0,
         "drop_from_high_pct": -49.3,
         "drop_score": 15,
@@ -23930,7 +23965,7 @@
       "price": 66.69,
       "market_cap": 3640948736,
       "details": {
-        "pb_ratio": 1.7,
+        "pb_ratio": 1.59,
         "pb_score": 10,
         "drop_from_high_pct": -23.8,
         "drop_score": 0,
@@ -24540,7 +24575,7 @@
       "price": 3165.59,
       "market_cap": 50440511488,
       "details": {
-        "pb_ratio": -17.22,
+        "pb_ratio": -20.46,
         "pb_score": 30,
         "drop_from_high_pct": -18.6,
         "drop_score": 0,
@@ -24568,7 +24603,7 @@
       "sector": "Consumer Discretionary",
       "score": 35,
       "price": 143.67,
-      "market_cap": 38445457408,
+      "market_cap": 38403952640,
       "details": {
         "pb_ratio": 1.69,
         "pb_score": 10,
@@ -24795,7 +24830,7 @@
       "price": 44.78,
       "market_cap": 12206609408,
       "details": {
-        "pb_ratio": 17.26,
+        "pb_ratio": 14.81,
         "pb_score": 0,
         "drop_from_high_pct": -41.1,
         "drop_score": 15,
@@ -24833,7 +24868,7 @@
         "revenue_growth_detail": [
           {
             "quarter": "2026-09-30",
-            "yoy_growth_pct": 0.5
+            "yoy_growth_pct": 0.6
           }
         ],
         "revenue_score": 5,
@@ -26575,7 +26610,7 @@
       "price": 190.33,
       "market_cap": 60532899840,
       "details": {
-        "pb_ratio": 8.7,
+        "pb_ratio": 8.75,
         "pb_score": 0,
         "drop_from_high_pct": -25.9,
         "drop_score": 8,
@@ -27153,7 +27188,7 @@
         "revenue_growth_detail": [
           {
             "quarter": "2026-09-30",
-            "yoy_growth_pct": 18.8
+            "yoy_growth_pct": 21.0
           }
         ],
         "revenue_score": 5,
@@ -27643,36 +27678,6 @@
       }
     },
     {
-      "ticker": "ITGR",
-      "name": "INTEGER HOLDINGS CORP",
-      "sector": "Health Care",
-      "score": 34,
-      "price": 126.97,
-      "market_cap": 4316641792,
-      "details": {
-        "pb_ratio": 2.5,
-        "pb_score": 0,
-        "drop_from_high_pct": -4.6,
-        "drop_score": 0,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-09-30",
-            "yoy_growth_pct": 1.6
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": 3.0,
-        "analyst_score": 8,
-        "fcf": 86022752,
-        "fcf_score": 15,
-        "debt_to_equity": 77.9,
-        "de_score": 6,
-        "shareholder_turnover": 1.7,
-        "turnover_score": 0
-      }
-    },
-    {
       "ticker": "GOLF",
       "name": "ACUSHNET HOLDINGS CORP",
       "sector": "Consumer Discretionary",
@@ -27915,7 +27920,7 @@
       "price": 6.55,
       "market_cap": 1386966784,
       "details": {
-        "pb_ratio": 3.1,
+        "pb_ratio": 2.9,
         "pb_score": 0,
         "drop_from_high_pct": -26.2,
         "drop_score": 8,
@@ -28104,7 +28109,7 @@
         "revenue_score": 5,
         "analyst_mean": 2.67,
         "analyst_score": 0,
-        "fcf": 35709248,
+        "fcf": 27939876,
         "fcf_score": 15,
         "debt_to_equity": 51.6,
         "de_score": 6,
@@ -28668,7 +28673,7 @@
       "sector": "Materials",
       "score": 33,
       "price": 54.57,
-      "market_cap": 3097579776,
+      "market_cap": 3097057792,
       "details": {
         "pb_ratio": 1.77,
         "pb_score": 10,
@@ -29363,36 +29368,6 @@
       }
     },
     {
-      "ticker": "SAIL",
-      "name": "SAILPOINT INC",
-      "sector": "Information Technology",
-      "score": 33,
-      "price": 24.61,
-      "market_cap": 14158666752,
-      "details": {
-        "pb_ratio": 2.03,
-        "pb_score": 0,
-        "drop_from_high_pct": -11.7,
-        "drop_score": 0,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-07-31",
-            "yoy_growth_pct": 19.5
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": 1.81,
-        "analyst_score": 0,
-        "fcf": 371864992,
-        "fcf_score": 15,
-        "debt_to_equity": 0.3,
-        "de_score": 10,
-        "shareholder_turnover": 4.9,
-        "turnover_score": 3
-      }
-    },
-    {
       "ticker": "MSBI",
       "name": "MIDLAND STATES BANCORP INC",
       "sector": "Financials",
@@ -29483,7 +29458,7 @@
       "sector": "Consumer Staples",
       "score": 33,
       "price": 14.29,
-      "market_cap": 2057219968,
+      "market_cap": 1266282880,
       "details": {
         "pb_ratio": 1.88,
         "pb_score": 10,
@@ -29548,7 +29523,7 @@
         "revenue_growth_detail": [
           {
             "quarter": "2026-09-30",
-            "yoy_growth_pct": 35.5
+            "yoy_growth_pct": 31.8
           }
         ],
         "revenue_score": 5,
@@ -29570,7 +29545,7 @@
       "price": 164.55,
       "market_cap": 130981806080,
       "details": {
-        "pb_ratio": 3.53,
+        "pb_ratio": 3.2,
         "pb_score": 0,
         "drop_from_high_pct": -38.9,
         "drop_score": 8,
@@ -31073,7 +31048,7 @@
         "revenue_growth_detail": [
           {
             "quarter": "2026-09-30",
-            "yoy_growth_pct": 13.3
+            "yoy_growth_pct": 30.1
           }
         ],
         "revenue_score": 5,
@@ -31313,7 +31288,7 @@
         "revenue_growth_detail": [
           {
             "quarter": "2026-09-30",
-            "yoy_growth_pct": 7.0
+            "yoy_growth_pct": 7.2
           }
         ],
         "revenue_score": 5,
@@ -32260,7 +32235,7 @@
       "price": 81.94,
       "market_cap": 15181198336,
       "details": {
-        "pb_ratio": 8.97,
+        "pb_ratio": 9.12,
         "pb_score": 0,
         "drop_from_high_pct": -12.2,
         "drop_score": 0,
@@ -33158,7 +33133,7 @@
         "revenue_growth_detail": [
           {
             "quarter": "2026-09-30",
-            "yoy_growth_pct": 2.0
+            "yoy_growth_pct": 5.9
           }
         ],
         "revenue_score": 5,
@@ -33284,36 +33259,6 @@
         "debt_to_equity": 3.4,
         "de_score": 10,
         "shareholder_turnover": 1.5,
-        "turnover_score": 0
-      }
-    },
-    {
-      "ticker": "PLUS",
-      "name": "EPLUS",
-      "sector": "Information Technology",
-      "score": 30,
-      "price": 96.97,
-      "market_cap": 2519143680,
-      "details": {
-        "pb_ratio": 2.44,
-        "pb_score": 0,
-        "drop_from_high_pct": -8.8,
-        "drop_score": 0,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-09-30",
-            "yoy_growth_pct": 9.2
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": null,
-        "analyst_score": 0,
-        "fcf": 22156876,
-        "fcf_score": 15,
-        "debt_to_equity": 13.9,
-        "de_score": 10,
-        "shareholder_turnover": 0.6,
         "turnover_score": 0
       }
     },
@@ -34233,6 +34178,36 @@
       }
     },
     {
+      "ticker": "SAIL",
+      "name": "SAILPOINT INC",
+      "sector": "Information Technology",
+      "score": 30,
+      "price": 24.61,
+      "market_cap": 14158666752,
+      "details": {
+        "pb_ratio": 2.05,
+        "pb_score": 0,
+        "drop_from_high_pct": -11.7,
+        "drop_score": 0,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-07-31",
+            "yoy_growth_pct": 19.5
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": 1.81,
+        "analyst_score": 0,
+        "fcf": 371864992,
+        "fcf_score": 15,
+        "debt_to_equity": 0.3,
+        "de_score": 10,
+        "shareholder_turnover": 2.8,
+        "turnover_score": 0
+      }
+    },
+    {
       "ticker": "NPK",
       "name": "NATIONAL PRESTO INDUSTRIES INC",
       "sector": "Industrials",
@@ -35018,6 +34993,31 @@
       }
     },
     {
+      "ticker": "ITGR",
+      "name": "INTEGER HOLDINGS CORP",
+      "sector": "Health Care",
+      "score": 29,
+      "price": 126.97,
+      "market_cap": 4316641792,
+      "details": {
+        "pb_ratio": 2.5,
+        "pb_score": 0,
+        "drop_from_high_pct": -4.6,
+        "drop_score": 0,
+        "revenue_growth_quarters": 0,
+        "revenue_growth_detail": [],
+        "revenue_score": 0,
+        "analyst_mean": 3.0,
+        "analyst_score": 8,
+        "fcf": 86022752,
+        "fcf_score": 15,
+        "debt_to_equity": 77.9,
+        "de_score": 6,
+        "shareholder_turnover": 1.7,
+        "turnover_score": 0
+      }
+    },
+    {
       "ticker": "AIN",
       "name": "ALBANY INTERNATIONAL CORP CLASS A",
       "sector": "Industrials",
@@ -35645,7 +35645,7 @@
       "price": 11.85,
       "market_cap": 4350181376,
       "details": {
-        "pb_ratio": 7.64,
+        "pb_ratio": 7.76,
         "pb_score": 0,
         "drop_from_high_pct": -77.1,
         "drop_score": 20,
@@ -36530,7 +36530,7 @@
       "price": 124.17,
       "market_cap": 983236411392,
       "details": {
-        "pb_ratio": 10.04,
+        "pb_ratio": 9.82,
         "pb_score": 0,
         "drop_from_high_pct": -8.1,
         "drop_score": 0,
@@ -36590,7 +36590,7 @@
       "price": 1048.88,
       "market_cap": 465493983232,
       "details": {
-        "pb_ratio": 12.99,
+        "pb_ratio": 19.5,
         "pb_score": 0,
         "drop_from_high_pct": -6.7,
         "drop_score": 0,
@@ -37130,7 +37130,7 @@
       "price": 91.3,
       "market_cap": 111969902592,
       "details": {
-        "pb_ratio": 2.37,
+        "pb_ratio": 2.33,
         "pb_score": 0,
         "drop_from_high_pct": -14.0,
         "drop_score": 0,
@@ -37288,7 +37288,7 @@
         "revenue_growth_detail": [
           {
             "quarter": "2026-09-30",
-            "yoy_growth_pct": 5.9
+            "yoy_growth_pct": 14.2
           }
         ],
         "revenue_score": 5,
@@ -38088,7 +38088,7 @@
       "sector": "Information Technology",
       "score": 26,
       "price": 141.39,
-      "market_cap": 21604390912,
+      "market_cap": 21533696000,
       "details": {
         "pb_ratio": 4.99,
         "pb_score": 0,
@@ -38098,7 +38098,7 @@
         "revenue_growth_detail": [
           {
             "quarter": "2026-09-30",
-            "yoy_growth_pct": 16.3
+            "yoy_growth_pct": 21.0
           }
         ],
         "revenue_score": 5,
@@ -38148,7 +38148,7 @@
       "sector": "Real Estate",
       "score": 26,
       "price": 63.66,
-      "market_cap": 24611481600,
+      "market_cap": 24609972224,
       "details": {
         "pb_ratio": 2.27,
         "pb_score": 0,
@@ -38418,7 +38418,7 @@
       "sector": "Industrials",
       "score": 26,
       "price": 325.99,
-      "market_cap": 18157436928,
+      "market_cap": 18163492864,
       "details": {
         "pb_ratio": 5.55,
         "pb_score": 0,
@@ -40003,7 +40003,7 @@
       "sector": "Industrials",
       "score": 26,
       "price": 97.59,
-      "market_cap": 5134668800,
+      "market_cap": 5130220032,
       "details": {
         "pb_ratio": 3.94,
         "pb_score": 0,
@@ -41113,7 +41113,7 @@
       "sector": "Energy",
       "score": 26,
       "price": 70.82,
-      "market_cap": 812496512,
+      "market_cap": 796462592,
       "details": {
         "pb_ratio": 2.55,
         "pb_score": 0,
@@ -41590,7 +41590,7 @@
       "price": 195.5,
       "market_cap": 34205605888,
       "details": {
-        "pb_ratio": 4.85,
+        "pb_ratio": 4.9,
         "pb_score": 0,
         "drop_from_high_pct": -20.2,
         "drop_score": 0,
@@ -41813,7 +41813,7 @@
       "sector": "Financials",
       "score": 25,
       "price": 25.77,
-      "market_cap": 7290391552,
+      "market_cap": 7288194048,
       "details": {
         "pb_ratio": 1.01,
         "pb_score": 20,
@@ -42122,7 +42122,7 @@
       "details": {
         "pb_ratio": 1.34,
         "pb_score": 20,
-        "drop_from_high_pct": 0.3,
+        "drop_from_high_pct": -2.9,
         "drop_score": 0,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -42302,7 +42302,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 1.0,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -42654,6 +42654,31 @@
         "debt_to_equity": null,
         "de_score": 0,
         "shareholder_turnover": 0.5,
+        "turnover_score": 0
+      }
+    },
+    {
+      "ticker": "PLUS",
+      "name": "EPLUS",
+      "sector": "Information Technology",
+      "score": 25,
+      "price": 96.97,
+      "market_cap": 2519143680,
+      "details": {
+        "pb_ratio": 2.44,
+        "pb_score": 0,
+        "drop_from_high_pct": -8.8,
+        "drop_score": 0,
+        "revenue_growth_quarters": 0,
+        "revenue_growth_detail": [],
+        "revenue_score": 0,
+        "analyst_mean": null,
+        "analyst_score": 0,
+        "fcf": 22156876,
+        "fcf_score": 15,
+        "debt_to_equity": 13.9,
+        "de_score": 10,
+        "shareholder_turnover": 0.6,
         "turnover_score": 0
       }
     },
@@ -43958,7 +43983,7 @@
         "revenue_growth_detail": [
           {
             "quarter": "2026-09-30",
-            "yoy_growth_pct": 6.7
+            "yoy_growth_pct": 15.8
           }
         ],
         "revenue_score": 5,
@@ -44923,7 +44948,7 @@
       "sector": "Consumer Discretionary",
       "score": 25,
       "price": 4.35,
-      "market_cap": 414687136,
+      "market_cap": 414399584,
       "details": {
         "pb_ratio": null,
         "pb_score": 0,
@@ -46200,7 +46225,7 @@
       "price": 637.04,
       "market_cap": 26746861568,
       "details": {
-        "pb_ratio": 10.31,
+        "pb_ratio": 10.61,
         "pb_score": 0,
         "drop_from_high_pct": -10.9,
         "drop_score": 0,
@@ -47643,7 +47668,7 @@
         "revenue_growth_detail": [
           {
             "quarter": "2026-09-30",
-            "yoy_growth_pct": 16.5
+            "yoy_growth_pct": 15.3
           }
         ],
         "revenue_score": 5,
@@ -47830,7 +47855,7 @@
       "price": 31.07,
       "market_cap": 10778698752,
       "details": {
-        "pb_ratio": 7.42,
+        "pb_ratio": 9.04,
         "pb_score": 0,
         "drop_from_high_pct": -9.1,
         "drop_score": 0,
@@ -49243,7 +49268,7 @@
       "sector": "Information Technology",
       "score": 21,
       "price": 114.17,
-      "market_cap": 10072263680,
+      "market_cap": 10071849984,
       "details": {
         "pb_ratio": 2.9,
         "pb_score": 0,
@@ -49475,7 +49500,7 @@
       "price": 63.19,
       "market_cap": 3320325120,
       "details": {
-        "pb_ratio": 1.9,
+        "pb_ratio": 1.81,
         "pb_score": 10,
         "drop_from_high_pct": -36.8,
         "drop_score": 8,
@@ -51265,7 +51290,7 @@
       "price": 48.62,
       "market_cap": 8085506048,
       "details": {
-        "pb_ratio": 8.79,
+        "pb_ratio": 9.53,
         "pb_score": 0,
         "drop_from_high_pct": -16.9,
         "drop_score": 0,
@@ -51333,7 +51358,7 @@
         "revenue_growth_detail": [
           {
             "quarter": "2026-09-30",
-            "yoy_growth_pct": 12.3
+            "yoy_growth_pct": 9.8
           }
         ],
         "revenue_score": 5,
@@ -52988,6 +53013,31 @@
       }
     },
     {
+      "ticker": "WSR",
+      "name": "WHITESTONE REIT",
+      "sector": "Real Estate",
+      "score": 18,
+      "price": 18.99,
+      "market_cap": 988012416,
+      "details": {
+        "pb_ratio": 2.12,
+        "pb_score": 0,
+        "drop_from_high_pct": -0.6,
+        "drop_score": 0,
+        "revenue_growth_quarters": 0,
+        "revenue_growth_detail": [],
+        "revenue_score": 0,
+        "analyst_mean": null,
+        "analyst_score": 0,
+        "fcf": 105923624,
+        "fcf_score": 15,
+        "debt_to_equity": 139.7,
+        "de_score": 3,
+        "shareholder_turnover": 0.8,
+        "turnover_score": 0
+      }
+    },
+    {
       "ticker": "RPC",
       "name": "RIDGEPOST CAPITAL INC CLASS A",
       "sector": "Financials",
@@ -53243,7 +53293,7 @@
         "revenue_growth_detail": [
           {
             "quarter": "2026-09-30",
-            "yoy_growth_pct": 10.9
+            "yoy_growth_pct": 24.2
           }
         ],
         "revenue_score": 5,
@@ -53298,7 +53348,7 @@
         "revenue_growth_detail": [
           {
             "quarter": "2026-09-30",
-            "yoy_growth_pct": 30.2
+            "yoy_growth_pct": 0.6
           }
         ],
         "revenue_score": 5,
@@ -54098,7 +54148,7 @@
       "sector": "Financials",
       "score": 15,
       "price": 31.75,
-      "market_cap": 913803968,
+      "market_cap": 909956352,
       "details": {
         "pb_ratio": 1.56,
         "pb_score": 10,
@@ -54588,7 +54638,7 @@
         "revenue_growth_detail": [
           {
             "quarter": "2026-09-30",
-            "yoy_growth_pct": 8.5
+            "yoy_growth_pct": 11.7
           }
         ],
         "revenue_score": 5,
@@ -56595,7 +56645,7 @@
       "sector": "Materials",
       "score": 78,
       "price": 2.44,
-      "market_cap": 137588304,
+      "market_cap": 137915392,
       "details": {
         "pb_ratio": 0.35,
         "pb_score": 30,
@@ -58387,7 +58437,7 @@
       "sector": "Energy",
       "score": 67,
       "price": 27.44,
-      "market_cap": 3933512192,
+      "market_cap": 3934377984,
       "details": {
         "pb_ratio": 0.73,
         "pb_score": 30,
@@ -60422,7 +60472,7 @@
       "sector": "Industrials",
       "score": 61,
       "price": 24.72,
-      "market_cap": 1482635264,
+      "market_cap": 1481966848,
       "details": {
         "pb_ratio": 1.09,
         "pb_score": 20,
@@ -60472,7 +60522,7 @@
         "fcf_score": 15,
         "debt_to_equity": 76.9,
         "de_score": 6,
-        "shareholder_turnover": 2.0,
+        "shareholder_turnover": 2.2,
         "turnover_score": 0
       }
     },
@@ -60703,7 +60753,7 @@
         "revenue_score": 5,
         "analyst_mean": 1.0,
         "analyst_score": 0,
-        "fcf": 79023624,
+        "fcf": 74585128,
         "fcf_score": 15,
         "debt_to_equity": 107.6,
         "de_score": 3,
@@ -60824,6 +60874,36 @@
         "de_score": 6,
         "shareholder_turnover": 0.8,
         "turnover_score": 0
+      }
+    },
+    {
+      "ticker": "KRUS",
+      "name": "KURA SUSHI USA INC",
+      "sector": "Consumer Discretionary",
+      "score": 61,
+      "price": 18.82,
+      "market_cap": 228733472,
+      "details": {
+        "pb_ratio": 0.99,
+        "pb_score": 30,
+        "drop_from_high_pct": -76.7,
+        "drop_score": 20,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-08-31",
+            "yoy_growth_pct": 13.3
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": null,
+        "analyst_score": 0,
+        "fcf": -33458624,
+        "fcf_score": 0,
+        "debt_to_equity": 93.3,
+        "de_score": 3,
+        "shareholder_turnover": 3.1,
+        "turnover_score": 3
       }
     },
     {
@@ -61092,7 +61172,7 @@
       "sector": "Financials",
       "score": 60,
       "price": 2.32,
-      "market_cap": 298222880,
+      "market_cap": 297452064,
       "details": {
         "pb_ratio": 0.24,
         "pb_score": 30,
@@ -61117,7 +61197,7 @@
       "sector": "Information Technology",
       "score": 60,
       "price": 47.83,
-      "market_cap": 636186880,
+      "market_cap": 637116160,
       "details": {
         "pb_ratio": 1.91,
         "pb_score": 10,
@@ -62522,7 +62602,7 @@
       "sector": "Industrials",
       "score": 58,
       "price": 11.62,
-      "market_cap": 948908608,
+      "market_cap": 948065728,
       "details": {
         "pb_ratio": 1.24,
         "pb_score": 20,
@@ -62783,36 +62863,6 @@
         "debt_to_equity": 145.8,
         "de_score": 3,
         "shareholder_turnover": 0.9,
-        "turnover_score": 0
-      }
-    },
-    {
-      "ticker": "KRUS",
-      "name": "KURA SUSHI USA INC",
-      "sector": "Consumer Discretionary",
-      "score": 58,
-      "price": 18.82,
-      "market_cap": 228733472,
-      "details": {
-        "pb_ratio": 0.99,
-        "pb_score": 30,
-        "drop_from_high_pct": -76.7,
-        "drop_score": 20,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-08-31",
-            "yoy_growth_pct": 13.3
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": null,
-        "analyst_score": 0,
-        "fcf": -33458624,
-        "fcf_score": 0,
-        "debt_to_equity": 93.3,
-        "de_score": 3,
-        "shareholder_turnover": 3.0,
         "turnover_score": 0
       }
     },
@@ -63189,7 +63239,7 @@
       "price": 20.37,
       "market_cap": 244078112,
       "details": {
-        "pb_ratio": 1.61,
+        "pb_ratio": 1.65,
         "pb_score": 10,
         "drop_from_high_pct": -71.8,
         "drop_score": 20,
@@ -64274,7 +64324,7 @@
       "sector": "Materials",
       "score": 78,
       "price": 2.44,
-      "market_cap": 137588304,
+      "market_cap": 137915392,
       "details": {
         "pb_ratio": 0.35,
         "pb_score": 30,
