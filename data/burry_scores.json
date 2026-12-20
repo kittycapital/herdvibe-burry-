@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19 23:00 UTC",
-  "updated_kst": "2026-12-20 08:00 KST",
+  "updated_at": "2026-12-20 23:15 UTC",
+  "updated_kst": "2026-12-21 08:15 KST",
   "total_screened": 1947,
   "burry_zone_count": 18,
-  "watchlist_count": 253,
+  "watchlist_count": 251,
   "failed_count": 0,
   "scoring_note": "120점 만점 / Burry Zone 75점+ / Watchlist 55~74점",
   "all_results": [
@@ -1242,7 +1242,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.75,
+        "analyst_mean": 1.33,
         "analyst_score": 0,
         "fcf": 25637500,
         "fcf_score": 15,
@@ -1497,7 +1497,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 1.0,
         "analyst_score": 0,
         "fcf": 48250000,
         "fcf_score": 15,
@@ -2398,31 +2398,6 @@
       }
     },
     {
-      "ticker": "SCHL",
-      "name": "SCHOLASTIC CORP",
-      "sector": "Communication",
-      "score": 67,
-      "price": 33.02,
-      "market_cap": 607879872,
-      "details": {
-        "pb_ratio": 0.82,
-        "pb_score": 30,
-        "drop_from_high_pct": -31.3,
-        "drop_score": 8,
-        "revenue_growth_quarters": 0,
-        "revenue_growth_detail": [],
-        "revenue_score": 0,
-        "analyst_mean": 3.0,
-        "analyst_score": 8,
-        "fcf": 35037500,
-        "fcf_score": 15,
-        "debt_to_equity": 77.6,
-        "de_score": 6,
-        "shareholder_turnover": 1.6,
-        "turnover_score": 0
-      }
-    },
-    {
       "ticker": "RHLD",
       "name": "RESOLUTE HOLDINGS MANAGEMENT INC",
       "sector": "Industrials",
@@ -2460,7 +2435,7 @@
       "price": 21.61,
       "market_cap": 615372032,
       "details": {
-        "pb_ratio": 0.49,
+        "pb_ratio": 0.5,
         "pb_score": 30,
         "drop_from_high_pct": -56.9,
         "drop_score": 15,
@@ -2469,7 +2444,7 @@
         "revenue_score": 0,
         "analyst_mean": 2.47,
         "analyst_score": 0,
-        "fcf": 58187500,
+        "fcf": 60812500,
         "fcf_score": 15,
         "debt_to_equity": 39.1,
         "de_score": 6,
@@ -2510,7 +2485,7 @@
       "price": 354.25,
       "market_cap": 220886269952,
       "details": {
-        "pb_ratio": -493.38,
+        "pb_ratio": -489.97,
         "pb_score": 30,
         "drop_from_high_pct": -40.5,
         "drop_score": 15,
@@ -4222,7 +4197,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.47,
+        "analyst_mean": 1.35,
         "analyst_score": 0,
         "fcf": 538590976,
         "fcf_score": 15,
@@ -4289,36 +4264,6 @@
         "debt_to_equity": 73.2,
         "de_score": 6,
         "shareholder_turnover": 1.0,
-        "turnover_score": 0
-      }
-    },
-    {
-      "ticker": "BIRK",
-      "name": "BIRKENSTOCK HOLDING PLC",
-      "sector": "Consumer Discretionary",
-      "score": 61,
-      "price": 26.14,
-      "market_cap": 4316399104,
-      "details": {
-        "pb_ratio": 1.48,
-        "pb_score": 20,
-        "drop_from_high_pct": -48.5,
-        "drop_score": 15,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-06-30",
-            "yoy_growth_pct": 17.4
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": 2.17,
-        "analyst_score": 0,
-        "fcf": 188231120,
-        "fcf_score": 15,
-        "debt_to_equity": 76.9,
-        "de_score": 6,
-        "shareholder_turnover": 2.4,
         "turnover_score": 0
       }
     },
@@ -4433,7 +4378,7 @@
         "fcf_score": 0,
         "debt_to_equity": 99.8,
         "de_score": 3,
-        "shareholder_turnover": 3.5,
+        "shareholder_turnover": 3.2,
         "turnover_score": 3
       }
     },
@@ -4922,7 +4867,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.35,
+        "analyst_mean": 2.3,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -6922,7 +6867,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 2.89,
         "analyst_score": 0,
         "fcf": 183350000,
         "fcf_score": 15,
@@ -9088,6 +9033,31 @@
       }
     },
     {
+      "ticker": "SCHL",
+      "name": "SCHOLASTIC CORP",
+      "sector": "Communication",
+      "score": 52,
+      "price": 33.02,
+      "market_cap": 607879872,
+      "details": {
+        "pb_ratio": 0.93,
+        "pb_score": 30,
+        "drop_from_high_pct": -31.3,
+        "drop_score": 8,
+        "revenue_growth_quarters": 0,
+        "revenue_growth_detail": [],
+        "revenue_score": 0,
+        "analyst_mean": 3.0,
+        "analyst_score": 8,
+        "fcf": null,
+        "fcf_score": 0,
+        "debt_to_equity": 77.6,
+        "de_score": 6,
+        "shareholder_turnover": 1.6,
+        "turnover_score": 0
+      }
+    },
+    {
       "ticker": "CLW",
       "name": "CLEARWATER PAPER CORP",
       "sector": "Materials",
@@ -9389,6 +9359,36 @@
         "debt_to_equity": 109.4,
         "de_score": 3,
         "shareholder_turnover": 0.8,
+        "turnover_score": 0
+      }
+    },
+    {
+      "ticker": "BIRK",
+      "name": "BIRKENSTOCK HOLDING PLC",
+      "sector": "Consumer Discretionary",
+      "score": 51,
+      "price": 26.14,
+      "market_cap": 4316399104,
+      "details": {
+        "pb_ratio": 1.56,
+        "pb_score": 10,
+        "drop_from_high_pct": -48.5,
+        "drop_score": 15,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-06-30",
+            "yoy_growth_pct": 17.4
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": 2.17,
+        "analyst_score": 0,
+        "fcf": 188231120,
+        "fcf_score": 15,
+        "debt_to_equity": 76.9,
+        "de_score": 6,
+        "shareholder_turnover": 2.4,
         "turnover_score": 0
       }
     },
@@ -9919,6 +9919,36 @@
         "debt_to_equity": null,
         "de_score": 0,
         "shareholder_turnover": 0.5,
+        "turnover_score": 0
+      }
+    },
+    {
+      "ticker": "AZO",
+      "name": "AUTOZONE INC",
+      "sector": "Consumer Discretionary",
+      "score": 50,
+      "price": 2929.2,
+      "market_cap": 46673870848,
+      "details": {
+        "pb_ratio": -15.94,
+        "pb_score": 30,
+        "drop_from_high_pct": -24.6,
+        "drop_score": 0,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-08-31",
+            "yoy_growth_pct": 1.7
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": 1.52,
+        "analyst_score": 0,
+        "fcf": 1212971904,
+        "fcf_score": 15,
+        "debt_to_equity": null,
+        "de_score": 0,
+        "shareholder_turnover": 0.9,
         "turnover_score": 0
       }
     },
@@ -11558,7 +11588,7 @@
         "fcf_score": 15,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 2.5,
+        "shareholder_turnover": 2.4,
         "turnover_score": 0
       }
     },
@@ -11789,7 +11819,7 @@
         "revenue_score": 5,
         "analyst_mean": null,
         "analyst_score": 0,
-        "fcf": 107220752,
+        "fcf": 106277624,
         "fcf_score": 15,
         "debt_to_equity": 23.4,
         "de_score": 10,
@@ -13627,7 +13657,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.64,
+        "analyst_mean": 1.62,
         "analyst_score": 0,
         "fcf": 223885376,
         "fcf_score": 15,
@@ -13837,7 +13867,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 2.25,
         "analyst_score": 0,
         "fcf": 354762496,
         "fcf_score": 15,
@@ -16233,6 +16263,31 @@
       }
     },
     {
+      "ticker": "NVR",
+      "name": "NVR INC",
+      "sector": "Consumer Discretionary",
+      "score": 44,
+      "price": 4857.2,
+      "market_cap": 12851122176,
+      "details": {
+        "pb_ratio": 3.74,
+        "pb_score": 0,
+        "drop_from_high_pct": -40.8,
+        "drop_score": 15,
+        "revenue_growth_quarters": 0,
+        "revenue_growth_detail": [],
+        "revenue_score": 0,
+        "analyst_mean": 3.43,
+        "analyst_score": 8,
+        "fcf": 706486656,
+        "fcf_score": 15,
+        "debt_to_equity": 32.2,
+        "de_score": 6,
+        "shareholder_turnover": 1.0,
+        "turnover_score": 0
+      }
+    },
+    {
       "ticker": "RRX",
       "name": "REGAL REXNORD CORP",
       "sector": "Industrials",
@@ -17792,7 +17847,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 2.4,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -17847,7 +17902,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 2.14,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -18604,7 +18659,7 @@
         "revenue_score": 0,
         "analyst_mean": 3.0,
         "analyst_score": 8,
-        "fcf": 798475008,
+        "fcf": 807837504,
         "fcf_score": 15,
         "debt_to_equity": 154.7,
         "de_score": 0,
@@ -18639,6 +18694,31 @@
         "debt_to_equity": 74.4,
         "de_score": 6,
         "shareholder_turnover": 1.3,
+        "turnover_score": 0
+      }
+    },
+    {
+      "ticker": "TOL",
+      "name": "TOLL BROTHERS INC",
+      "sector": "Consumer Discretionary",
+      "score": 41,
+      "price": 129.92,
+      "market_cap": 11743728640,
+      "details": {
+        "pb_ratio": 1.36,
+        "pb_score": 20,
+        "drop_from_high_pct": -22.8,
+        "drop_score": 0,
+        "revenue_growth_quarters": 0,
+        "revenue_growth_detail": [],
+        "revenue_score": 0,
+        "analyst_mean": 1.71,
+        "analyst_score": 0,
+        "fcf": 400868640,
+        "fcf_score": 15,
+        "debt_to_equity": 34.7,
+        "de_score": 6,
+        "shareholder_turnover": 0.8,
         "turnover_score": 0
       }
     },
@@ -19917,7 +19997,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 2.0,
         "analyst_score": 0,
         "fcf": 244800000,
         "fcf_score": 15,
@@ -20315,7 +20395,7 @@
       "price": 806.37,
       "market_cap": 911726346240,
       "details": {
-        "pb_ratio": 4.96,
+        "pb_ratio": 4.97,
         "pb_score": 0,
         "drop_from_high_pct": -35.7,
         "drop_score": 8,
@@ -20327,9 +20407,9 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.44,
+        "analyst_mean": 1.46,
         "analyst_score": 0,
-        "fcf": 43818373120,
+        "fcf": 47328374784,
         "fcf_score": 15,
         "debt_to_equity": 2.6,
         "de_score": 10,
@@ -20830,6 +20910,36 @@
         "de_score": 0,
         "shareholder_turnover": 0.7,
         "turnover_score": 0
+      }
+    },
+    {
+      "ticker": "DKS",
+      "name": "DICKS SPORTING INC",
+      "sector": "Consumer Discretionary",
+      "score": 38,
+      "price": 131.81,
+      "market_cap": 10976171008,
+      "details": {
+        "pb_ratio": 2.22,
+        "pb_score": 0,
+        "drop_from_high_pct": -46.1,
+        "drop_score": 15,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-07-31",
+            "yoy_growth_pct": 58.7
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": 2.34,
+        "analyst_score": 0,
+        "fcf": 235728624,
+        "fcf_score": 15,
+        "debt_to_equity": 183.1,
+        "de_score": 0,
+        "shareholder_turnover": 3.5,
+        "turnover_score": 3
       }
     },
     {
@@ -23108,31 +23218,6 @@
       }
     },
     {
-      "ticker": "NVR",
-      "name": "NVR INC",
-      "sector": "Consumer Discretionary",
-      "score": 36,
-      "price": 4857.2,
-      "market_cap": 12851122176,
-      "details": {
-        "pb_ratio": 3.74,
-        "pb_score": 0,
-        "drop_from_high_pct": -40.8,
-        "drop_score": 15,
-        "revenue_growth_quarters": 0,
-        "revenue_growth_detail": [],
-        "revenue_score": 0,
-        "analyst_mean": null,
-        "analyst_score": 0,
-        "fcf": 706486656,
-        "fcf_score": 15,
-        "debt_to_equity": 32.2,
-        "de_score": 6,
-        "shareholder_turnover": 1.0,
-        "turnover_score": 0
-      }
-    },
-    {
       "ticker": "ZBH",
       "name": "ZIMMER BIOMET HOLDINGS INC",
       "sector": "Health Care",
@@ -23438,7 +23523,7 @@
         "fcf_score": 15,
         "debt_to_equity": 33.7,
         "de_score": 6,
-        "shareholder_turnover": 1.4,
+        "shareholder_turnover": 1.5,
         "turnover_score": 0
       }
     },
@@ -24073,36 +24158,6 @@
       }
     },
     {
-      "ticker": "AZO",
-      "name": "AUTOZONE INC",
-      "sector": "Consumer Discretionary",
-      "score": 35,
-      "price": 2929.2,
-      "market_cap": 46673870848,
-      "details": {
-        "pb_ratio": -15.94,
-        "pb_score": 30,
-        "drop_from_high_pct": -24.6,
-        "drop_score": 0,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-08-31",
-            "yoy_growth_pct": 1.7
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": 1.52,
-        "analyst_score": 0,
-        "fcf": null,
-        "fcf_score": 0,
-        "debt_to_equity": null,
-        "de_score": 0,
-        "shareholder_turnover": 0.9,
-        "turnover_score": 0
-      }
-    },
-    {
       "ticker": "DHI",
       "name": "D R HORTON INC",
       "sector": "Consumer Discretionary",
@@ -24264,36 +24319,6 @@
         "debt_to_equity": 158.3,
         "de_score": 0,
         "shareholder_turnover": 1.5,
-        "turnover_score": 0
-      }
-    },
-    {
-      "ticker": "DKS",
-      "name": "DICKS SPORTING INC",
-      "sector": "Consumer Discretionary",
-      "score": 35,
-      "price": 131.81,
-      "market_cap": 10976171008,
-      "details": {
-        "pb_ratio": 2.22,
-        "pb_score": 0,
-        "drop_from_high_pct": -46.1,
-        "drop_score": 15,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-07-31",
-            "yoy_growth_pct": 58.7
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": 2.34,
-        "analyst_score": 0,
-        "fcf": 235728624,
-        "fcf_score": 15,
-        "debt_to_equity": 183.1,
-        "de_score": 0,
-        "shareholder_turnover": 2.8,
         "turnover_score": 0
       }
     },
@@ -24912,7 +24937,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 2.75,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -25103,7 +25128,7 @@
       "sector": "Financials",
       "score": 35,
       "price": 7.06,
-      "market_cap": 865429056,
+      "market_cap": 861587072,
       "details": {
         "pb_ratio": 0.85,
         "pb_score": 30,
@@ -25647,7 +25672,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 2.0,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -25702,7 +25727,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 1.25,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -27723,7 +27748,7 @@
         "fcf_score": 15,
         "debt_to_equity": 51.6,
         "de_score": 6,
-        "shareholder_turnover": 2.1,
+        "shareholder_turnover": 2.2,
         "turnover_score": 0
       }
     },
@@ -28388,6 +28413,31 @@
       }
     },
     {
+      "ticker": "RLI",
+      "name": "RLI CORP",
+      "sector": "Financials",
+      "score": 33,
+      "price": 60.85,
+      "market_cap": 5581894144,
+      "details": {
+        "pb_ratio": 3.29,
+        "pb_score": 0,
+        "drop_from_high_pct": -16.6,
+        "drop_score": 0,
+        "revenue_growth_quarters": 0,
+        "revenue_growth_detail": [],
+        "revenue_score": 0,
+        "analyst_mean": 3.38,
+        "analyst_score": 8,
+        "fcf": 291155360,
+        "fcf_score": 15,
+        "debt_to_equity": 18.7,
+        "de_score": 10,
+        "shareholder_turnover": 0.7,
+        "turnover_score": 0
+      }
+    },
+    {
       "ticker": "EPAM",
       "name": "EPAM SYSTEMS INC",
       "sector": "Information Technology",
@@ -28487,7 +28537,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 2.67,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -29363,6 +29413,36 @@
       }
     },
     {
+      "ticker": "MSBI",
+      "name": "MIDLAND STATES BANCORP INC",
+      "sector": "Financials",
+      "score": 33,
+      "price": 26.35,
+      "market_cap": 548141888,
+      "details": {
+        "pb_ratio": 1.3,
+        "pb_score": 20,
+        "drop_from_high_pct": -24.9,
+        "drop_score": 0,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-09-30",
+            "yoy_growth_pct": 4.5
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": 3.0,
+        "analyst_score": 8,
+        "fcf": null,
+        "fcf_score": 0,
+        "debt_to_equity": null,
+        "de_score": 0,
+        "shareholder_turnover": 0.5,
+        "turnover_score": 0
+      }
+    },
+    {
       "ticker": "CARS",
       "name": "CARS.COM INC",
       "sector": "Communication",
@@ -29752,7 +29832,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.93,
+        "analyst_mean": 1.89,
         "analyst_score": 0,
         "fcf": 3143124992,
         "fcf_score": 15,
@@ -31052,7 +31132,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.33,
+        "analyst_mean": 1.35,
         "analyst_score": 0,
         "fcf": 7357125120,
         "fcf_score": 15,
@@ -34357,7 +34437,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.0,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 54348500,
         "fcf_score": 15,
@@ -34423,7 +34503,7 @@
         "fcf_score": 15,
         "debt_to_equity": 8.3,
         "de_score": 10,
-        "shareholder_turnover": 2.0,
+        "shareholder_turnover": 1.7,
         "turnover_score": 0
       }
     },
@@ -34612,7 +34692,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": null,
+        "analyst_mean": 2.5,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -37744,11 +37824,11 @@
         "revenue_score": 5,
         "analyst_mean": 1.5,
         "analyst_score": 0,
-        "fcf": 1309874944,
+        "fcf": 1285500032,
         "fcf_score": 15,
-        "debt_to_equity": 39.3,
+        "debt_to_equity": 39.7,
         "de_score": 6,
-        "shareholder_turnover": 0.6,
+        "shareholder_turnover": 0.5,
         "turnover_score": 0
       }
     },
@@ -38824,31 +38904,6 @@
         "debt_to_equity": 41.1,
         "de_score": 6,
         "shareholder_turnover": 1.0,
-        "turnover_score": 0
-      }
-    },
-    {
-      "ticker": "TOL",
-      "name": "TOLL BROTHERS INC",
-      "sector": "Consumer Discretionary",
-      "score": 26,
-      "price": 129.92,
-      "market_cap": 11743728640,
-      "details": {
-        "pb_ratio": 1.36,
-        "pb_score": 20,
-        "drop_from_high_pct": -22.8,
-        "drop_score": 0,
-        "revenue_growth_quarters": 0,
-        "revenue_growth_detail": [],
-        "revenue_score": 0,
-        "analyst_mean": 1.71,
-        "analyst_score": 0,
-        "fcf": null,
-        "fcf_score": 0,
-        "debt_to_equity": 33.1,
-        "de_score": 6,
-        "shareholder_turnover": 0.8,
         "turnover_score": 0
       }
     },
@@ -41223,7 +41278,7 @@
         "fcf_score": 15,
         "debt_to_equity": 31.9,
         "de_score": 6,
-        "shareholder_turnover": 1.2,
+        "shareholder_turnover": 1.1,
         "turnover_score": 0
       }
     },
@@ -42368,31 +42423,6 @@
       }
     },
     {
-      "ticker": "RLI",
-      "name": "RLI CORP",
-      "sector": "Financials",
-      "score": 25,
-      "price": 60.85,
-      "market_cap": 5581894144,
-      "details": {
-        "pb_ratio": 3.29,
-        "pb_score": 0,
-        "drop_from_high_pct": -16.6,
-        "drop_score": 0,
-        "revenue_growth_quarters": 0,
-        "revenue_growth_detail": [],
-        "revenue_score": 0,
-        "analyst_mean": null,
-        "analyst_score": 0,
-        "fcf": 291155360,
-        "fcf_score": 15,
-        "debt_to_equity": 18.7,
-        "de_score": 10,
-        "shareholder_turnover": 0.7,
-        "turnover_score": 0
-      }
-    },
-    {
       "ticker": "WSFS",
       "name": "WSFS FINANCIAL CORP",
       "sector": "Financials",
@@ -43417,7 +43447,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 1.6,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -43942,7 +43972,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 1.6,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -44103,36 +44133,6 @@
       }
     },
     {
-      "ticker": "MSBI",
-      "name": "MIDLAND STATES BANCORP INC",
-      "sector": "Financials",
-      "score": 25,
-      "price": 26.35,
-      "market_cap": 548141888,
-      "details": {
-        "pb_ratio": 1.3,
-        "pb_score": 20,
-        "drop_from_high_pct": -24.9,
-        "drop_score": 0,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-09-30",
-            "yoy_growth_pct": 4.5
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": null,
-        "analyst_score": 0,
-        "fcf": null,
-        "fcf_score": 0,
-        "debt_to_equity": null,
-        "de_score": 0,
-        "shareholder_turnover": 0.5,
-        "turnover_score": 0
-      }
-    },
-    {
       "ticker": "EQBK",
       "name": "EQUITY BANCSHARES INC CLASS A",
       "sector": "Financials",
@@ -44212,7 +44212,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 1.5,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -44302,7 +44302,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 2.0,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -44762,7 +44762,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 2.6,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -47978,6 +47978,36 @@
       }
     },
     {
+      "ticker": "BANF",
+      "name": "BANCFIRST CORP",
+      "sector": "Financials",
+      "score": 23,
+      "price": 100.29,
+      "market_cap": 3372223488,
+      "details": {
+        "pb_ratio": 1.69,
+        "pb_score": 10,
+        "drop_from_high_pct": -18.8,
+        "drop_score": 0,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-09-30",
+            "yoy_growth_pct": 6.8
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": 3.0,
+        "analyst_score": 8,
+        "fcf": null,
+        "fcf_score": 0,
+        "debt_to_equity": null,
+        "de_score": 0,
+        "shareholder_turnover": 0.5,
+        "turnover_score": 0
+      }
+    },
+    {
       "ticker": "ATRO",
       "name": "ASTRONICS CORP",
       "sector": "Industrials",
@@ -50472,7 +50502,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.18,
+        "analyst_mean": 2.09,
         "analyst_score": 0,
         "fcf": 1811250048,
         "fcf_score": 15,
@@ -53842,7 +53872,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.0,
+        "analyst_mean": 1.91,
         "analyst_score": 0,
         "fcf": 416237504,
         "fcf_score": 15,
@@ -53989,36 +54019,6 @@
         "debt_to_equity": null,
         "de_score": 0,
         "shareholder_turnover": 0.3,
-        "turnover_score": 0
-      }
-    },
-    {
-      "ticker": "BANF",
-      "name": "BANCFIRST CORP",
-      "sector": "Financials",
-      "score": 15,
-      "price": 100.29,
-      "market_cap": 3372223488,
-      "details": {
-        "pb_ratio": 1.69,
-        "pb_score": 10,
-        "drop_from_high_pct": -18.8,
-        "drop_score": 0,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-09-30",
-            "yoy_growth_pct": 6.8
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": null,
-        "analyst_score": 0,
-        "fcf": null,
-        "fcf_score": 0,
-        "debt_to_equity": null,
-        "de_score": 0,
-        "shareholder_turnover": 0.5,
         "turnover_score": 0
       }
     },
@@ -54977,7 +54977,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 1.92,
         "analyst_score": 0,
         "fcf": -681896640,
         "fcf_score": 0,
@@ -55142,7 +55142,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.92,
+        "analyst_mean": 1.88,
         "analyst_score": 0,
         "fcf": -287087488,
         "fcf_score": 0,
@@ -57431,7 +57431,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.75,
+        "analyst_mean": 1.33,
         "analyst_score": 0,
         "fcf": 25637500,
         "fcf_score": 15,
@@ -57686,7 +57686,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 1.0,
         "analyst_score": 0,
         "fcf": 48250000,
         "fcf_score": 15,
@@ -58587,31 +58587,6 @@
       }
     },
     {
-      "ticker": "SCHL",
-      "name": "SCHOLASTIC CORP",
-      "sector": "Communication",
-      "score": 67,
-      "price": 33.02,
-      "market_cap": 607879872,
-      "details": {
-        "pb_ratio": 0.82,
-        "pb_score": 30,
-        "drop_from_high_pct": -31.3,
-        "drop_score": 8,
-        "revenue_growth_quarters": 0,
-        "revenue_growth_detail": [],
-        "revenue_score": 0,
-        "analyst_mean": 3.0,
-        "analyst_score": 8,
-        "fcf": 35037500,
-        "fcf_score": 15,
-        "debt_to_equity": 77.6,
-        "de_score": 6,
-        "shareholder_turnover": 1.6,
-        "turnover_score": 0
-      }
-    },
-    {
       "ticker": "RHLD",
       "name": "RESOLUTE HOLDINGS MANAGEMENT INC",
       "sector": "Industrials",
@@ -58649,7 +58624,7 @@
       "price": 21.61,
       "market_cap": 615372032,
       "details": {
-        "pb_ratio": 0.49,
+        "pb_ratio": 0.5,
         "pb_score": 30,
         "drop_from_high_pct": -56.9,
         "drop_score": 15,
@@ -58658,7 +58633,7 @@
         "revenue_score": 0,
         "analyst_mean": 2.47,
         "analyst_score": 0,
-        "fcf": 58187500,
+        "fcf": 60812500,
         "fcf_score": 15,
         "debt_to_equity": 39.1,
         "de_score": 6,
@@ -58699,7 +58674,7 @@
       "price": 354.25,
       "market_cap": 220886269952,
       "details": {
-        "pb_ratio": -493.38,
+        "pb_ratio": -489.97,
         "pb_score": 30,
         "drop_from_high_pct": -40.5,
         "drop_score": 15,
@@ -60411,7 +60386,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.47,
+        "analyst_mean": 1.35,
         "analyst_score": 0,
         "fcf": 538590976,
         "fcf_score": 15,
@@ -60478,36 +60453,6 @@
         "debt_to_equity": 73.2,
         "de_score": 6,
         "shareholder_turnover": 1.0,
-        "turnover_score": 0
-      }
-    },
-    {
-      "ticker": "BIRK",
-      "name": "BIRKENSTOCK HOLDING PLC",
-      "sector": "Consumer Discretionary",
-      "score": 61,
-      "price": 26.14,
-      "market_cap": 4316399104,
-      "details": {
-        "pb_ratio": 1.48,
-        "pb_score": 20,
-        "drop_from_high_pct": -48.5,
-        "drop_score": 15,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-06-30",
-            "yoy_growth_pct": 17.4
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": 2.17,
-        "analyst_score": 0,
-        "fcf": 188231120,
-        "fcf_score": 15,
-        "debt_to_equity": 76.9,
-        "de_score": 6,
-        "shareholder_turnover": 2.4,
         "turnover_score": 0
       }
     },
@@ -60622,7 +60567,7 @@
         "fcf_score": 0,
         "debt_to_equity": 99.8,
         "de_score": 3,
-        "shareholder_turnover": 3.5,
+        "shareholder_turnover": 3.2,
         "turnover_score": 3
       }
     },
@@ -61111,7 +61056,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.35,
+        "analyst_mean": 2.3,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -63111,7 +63056,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 2.89,
         "analyst_score": 0,
         "fcf": 183350000,
         "fcf_score": 15,
