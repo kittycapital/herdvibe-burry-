@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25 23:55 UTC",
-  "updated_kst": "2026-12-26 08:55 KST",
+  "updated_at": "2026-12-26 23:31 UTC",
+  "updated_kst": "2026-12-27 08:31 KST",
   "total_screened": 1947,
   "burry_zone_count": 16,
   "watchlist_count": 242,
@@ -87,7 +87,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.0,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 12086000,
         "fcf_score": 15,
@@ -457,7 +457,7 @@
       "details": {
         "pb_ratio": 0.64,
         "pb_score": 30,
-        "drop_from_high_pct": -89.6,
+        "drop_from_high_pct": -88.9,
         "drop_score": 20,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -609,36 +609,6 @@
         "debt_to_equity": 0.7,
         "de_score": 10,
         "shareholder_turnover": 1.4,
-        "turnover_score": 0
-      }
-    },
-    {
-      "ticker": "YELP",
-      "name": "YELP INC",
-      "sector": "Communication",
-      "score": 73,
-      "price": 18.24,
-      "market_cap": 993950400,
-      "details": {
-        "pb_ratio": 1.48,
-        "pb_score": 20,
-        "drop_from_high_pct": -41.4,
-        "drop_score": 15,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-09-30",
-            "yoy_growth_pct": 19.5
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": 3.0,
-        "analyst_score": 8,
-        "fcf": 267520624,
-        "fcf_score": 15,
-        "debt_to_equity": 14.4,
-        "de_score": 10,
-        "shareholder_turnover": 1.5,
         "turnover_score": 0
       }
     },
@@ -1018,6 +988,31 @@
       }
     },
     {
+      "ticker": "FLO",
+      "name": "FLOWERS FOODS INC",
+      "sector": "Consumer Staples",
+      "score": 71,
+      "price": 5.2,
+      "market_cap": 1102823424,
+      "details": {
+        "pb_ratio": 0.84,
+        "pb_score": 30,
+        "drop_from_high_pct": -57.2,
+        "drop_score": 15,
+        "revenue_growth_quarters": 0,
+        "revenue_growth_detail": [],
+        "revenue_score": 0,
+        "analyst_mean": 3.2,
+        "analyst_score": 8,
+        "fcf": 321740864,
+        "fcf_score": 15,
+        "debt_to_equity": 153.5,
+        "de_score": 0,
+        "shareholder_turnover": 3.1,
+        "turnover_score": 3
+      }
+    },
+    {
       "ticker": "LGIH",
       "name": "LGI HOMES INC",
       "sector": "Consumer Discretionary",
@@ -1267,7 +1262,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.57,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 34977000,
         "fcf_score": 15,
@@ -1758,31 +1753,6 @@
       }
     },
     {
-      "ticker": "LUMN",
-      "name": "LUMEN TECHNOLOGIES INC",
-      "sector": "Communication",
-      "score": 68,
-      "price": 5.225,
-      "market_cap": 5387197952,
-      "details": {
-        "pb_ratio": -3.13,
-        "pb_score": 30,
-        "drop_from_high_pct": -53.8,
-        "drop_score": 15,
-        "revenue_growth_quarters": 0,
-        "revenue_growth_detail": [],
-        "revenue_score": 0,
-        "analyst_mean": 3.1,
-        "analyst_score": 8,
-        "fcf": 2263624960,
-        "fcf_score": 15,
-        "debt_to_equity": null,
-        "de_score": 0,
-        "shareholder_turnover": 1.1,
-        "turnover_score": 0
-      }
-    },
-    {
       "ticker": "BCC",
       "name": "BOISE CASCADE",
       "sector": "Industrials",
@@ -1894,31 +1864,6 @@
         "debt_to_equity": 130.0,
         "de_score": 3,
         "shareholder_turnover": 1.1,
-        "turnover_score": 0
-      }
-    },
-    {
-      "ticker": "FLO",
-      "name": "FLOWERS FOODS INC",
-      "sector": "Consumer Staples",
-      "score": 68,
-      "price": 5.2,
-      "market_cap": 1102823424,
-      "details": {
-        "pb_ratio": 0.84,
-        "pb_score": 30,
-        "drop_from_high_pct": -57.2,
-        "drop_score": 15,
-        "revenue_growth_quarters": 0,
-        "revenue_growth_detail": [],
-        "revenue_score": 0,
-        "analyst_mean": 3.2,
-        "analyst_score": 8,
-        "fcf": 321740864,
-        "fcf_score": 15,
-        "debt_to_equity": 153.5,
-        "de_score": 0,
-        "shareholder_turnover": 2.8,
         "turnover_score": 0
       }
     },
@@ -2317,7 +2262,7 @@
       "details": {
         "pb_ratio": 0.63,
         "pb_score": 30,
-        "drop_from_high_pct": -59.3,
+        "drop_from_high_pct": -59.0,
         "drop_score": 15,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -2367,7 +2312,7 @@
       "details": {
         "pb_ratio": 1.18,
         "pb_score": 20,
-        "drop_from_high_pct": -37.9,
+        "drop_from_high_pct": -35.2,
         "drop_score": 8,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -2452,7 +2397,7 @@
       "details": {
         "pb_ratio": -66.68,
         "pb_score": 30,
-        "drop_from_high_pct": -45.1,
+        "drop_from_high_pct": -44.6,
         "drop_score": 15,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -2708,6 +2653,36 @@
       }
     },
     {
+      "ticker": "YELP",
+      "name": "YELP INC",
+      "sector": "Communication",
+      "score": 65,
+      "price": 18.24,
+      "market_cap": 993950400,
+      "details": {
+        "pb_ratio": 1.48,
+        "pb_score": 20,
+        "drop_from_high_pct": -41.4,
+        "drop_score": 15,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-09-30",
+            "yoy_growth_pct": 19.5
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": null,
+        "analyst_score": 0,
+        "fcf": 267520624,
+        "fcf_score": 15,
+        "debt_to_equity": 14.4,
+        "de_score": 10,
+        "shareholder_turnover": 1.5,
+        "turnover_score": 0
+      }
+    },
+    {
       "ticker": "BRBR",
       "name": "BELLRING BRANDS INC",
       "sector": "Consumer Staples",
@@ -2717,7 +2692,7 @@
       "details": {
         "pb_ratio": -4.84,
         "pb_score": 30,
-        "drop_from_high_pct": -41.7,
+        "drop_from_high_pct": -41.2,
         "drop_score": 15,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -2812,8 +2787,8 @@
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
           {
-            "quarter": "2026-06-30",
-            "yoy_growth_pct": 20.6
+            "quarter": "2026-09-30",
+            "yoy_growth_pct": 17.0
           }
         ],
         "revenue_score": 5,
@@ -3724,7 +3699,7 @@
         "revenue_score": 5,
         "analyst_mean": 2.0,
         "analyst_score": 0,
-        "fcf": 918625024,
+        "fcf": 935500032,
         "fcf_score": 15,
         "debt_to_equity": 58.5,
         "de_score": 6,
@@ -4072,7 +4047,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.5,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 97817376,
         "fcf_score": 15,
@@ -4374,6 +4349,31 @@
         "debt_to_equity": 3.0,
         "de_score": 10,
         "shareholder_turnover": 1.6,
+        "turnover_score": 0
+      }
+    },
+    {
+      "ticker": "LUMN",
+      "name": "LUMEN TECHNOLOGIES INC",
+      "sector": "Communication",
+      "score": 60,
+      "price": 5.225,
+      "market_cap": 5387197952,
+      "details": {
+        "pb_ratio": -3.13,
+        "pb_score": 30,
+        "drop_from_high_pct": -53.8,
+        "drop_score": 15,
+        "revenue_growth_quarters": 0,
+        "revenue_growth_detail": [],
+        "revenue_score": 0,
+        "analyst_mean": null,
+        "analyst_score": 0,
+        "fcf": 2263624960,
+        "fcf_score": 15,
+        "debt_to_equity": null,
+        "de_score": 0,
+        "shareholder_turnover": 1.1,
         "turnover_score": 0
       }
     },
@@ -5062,7 +5062,7 @@
       "details": {
         "pb_ratio": 0.83,
         "pb_score": 30,
-        "drop_from_high_pct": -27.6,
+        "drop_from_high_pct": -27.3,
         "drop_score": 8,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -6407,7 +6407,7 @@
       "details": {
         "pb_ratio": 0.73,
         "pb_score": 30,
-        "drop_from_high_pct": -11.1,
+        "drop_from_high_pct": -10.3,
         "drop_score": 0,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -6417,7 +6417,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.2,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 1778249984,
         "fcf_score": 15,
@@ -6588,7 +6588,7 @@
         "fcf_score": 15,
         "debt_to_equity": 143.0,
         "de_score": 3,
-        "shareholder_turnover": 3.1,
+        "shareholder_turnover": 4.3,
         "turnover_score": 3
       }
     },
@@ -7282,7 +7282,7 @@
       "details": {
         "pb_ratio": 0.98,
         "pb_score": 30,
-        "drop_from_high_pct": -15.0,
+        "drop_from_high_pct": -14.5,
         "drop_score": 0,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -7947,7 +7947,7 @@
       "details": {
         "pb_ratio": -37.65,
         "pb_score": 30,
-        "drop_from_high_pct": -35.7,
+        "drop_from_high_pct": -34.8,
         "drop_score": 8,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -8562,7 +8562,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 1.17,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": -5577750,
         "fcf_score": 0,
@@ -9967,7 +9967,7 @@
       "details": {
         "pb_ratio": -3.15,
         "pb_score": 30,
-        "drop_from_high_pct": -11.3,
+        "drop_from_high_pct": -11.1,
         "drop_score": 0,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -10277,7 +10277,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.8,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 622845504,
         "fcf_score": 15,
@@ -11407,7 +11407,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.86,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 32658250,
         "fcf_score": 15,
@@ -11547,7 +11547,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.5,
+        "analyst_mean": 2.55,
         "analyst_score": 0,
         "fcf": -512462496,
         "fcf_score": 0,
@@ -13067,7 +13067,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.4,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 1169037440,
         "fcf_score": 15,
@@ -14457,7 +14457,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.18,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 684667648,
         "fcf_score": 15,
@@ -14682,7 +14682,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.5,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 344341504,
         "fcf_score": 15,
@@ -15077,7 +15077,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.35,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 398249984,
         "fcf_score": 15,
@@ -15388,36 +15388,6 @@
       }
     },
     {
-      "ticker": "FIZZ",
-      "name": "NATIONAL BEVERAGE CORP",
-      "sector": "Consumer Staples",
-      "score": 45,
-      "price": 34.32,
-      "market_cap": 3212877312,
-      "details": {
-        "pb_ratio": 7.99,
-        "pb_score": 0,
-        "drop_from_high_pct": -15.5,
-        "drop_score": 0,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-07-31",
-            "yoy_growth_pct": 4.8
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": 5.0,
-        "analyst_score": 15,
-        "fcf": 142897872,
-        "fcf_score": 15,
-        "debt_to_equity": 13.8,
-        "de_score": 10,
-        "shareholder_turnover": 0.9,
-        "turnover_score": 0
-      }
-    },
-    {
       "ticker": "LZ",
       "name": "LEGALZOOM COM INC",
       "sector": "Industrials",
@@ -15622,7 +15592,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 1.8,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 143150000,
         "fcf_score": 15,
@@ -16872,7 +16842,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.47,
+        "analyst_mean": 2.53,
         "analyst_score": 0,
         "fcf": 98500200,
         "fcf_score": 15,
@@ -16992,7 +16962,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.8,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 324802624,
         "fcf_score": 15,
@@ -18252,7 +18222,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.89,
+        "analyst_mean": 1.95,
         "analyst_score": 0,
         "fcf": 1760697728,
         "fcf_score": 15,
@@ -18477,7 +18447,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 1.29,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 150964256,
         "fcf_score": 15,
@@ -18652,7 +18622,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.62,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 196614432,
         "fcf_score": 15,
@@ -19827,7 +19797,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.45,
+        "analyst_mean": 1.43,
         "analyst_score": 0,
         "fcf": 47328374784,
         "fcf_score": 15,
@@ -20032,7 +20002,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.68,
+        "analyst_mean": 1.64,
         "analyst_score": 0,
         "fcf": 350984128,
         "fcf_score": 15,
@@ -20092,7 +20062,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.08,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 997019136,
         "fcf_score": 15,
@@ -20333,7 +20303,7 @@
         "fcf_score": 15,
         "debt_to_equity": 183.1,
         "de_score": 0,
-        "shareholder_turnover": 3.2,
+        "shareholder_turnover": 3.4,
         "turnover_score": 3
       }
     },
@@ -21617,7 +21587,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.38,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 106926624,
         "fcf_score": 15,
@@ -22217,7 +22187,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.43,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 73168872,
         "fcf_score": 15,
@@ -22832,7 +22802,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.4,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 745047616,
         "fcf_score": 15,
@@ -24447,7 +24417,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 1.83,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 373398496,
         "fcf_score": 15,
@@ -24672,7 +24642,7 @@
       "details": {
         "pb_ratio": 0.8,
         "pb_score": 30,
-        "drop_from_high_pct": -18.3,
+        "drop_from_high_pct": -18.1,
         "drop_score": 0,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -24918,7 +24888,7 @@
         "fcf_score": 0,
         "debt_to_equity": null,
         "de_score": 0,
-        "shareholder_turnover": 0.8,
+        "shareholder_turnover": 0.7,
         "turnover_score": 0
       }
     },
@@ -25717,7 +25687,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.96,
+        "analyst_mean": 2.0,
         "analyst_score": 0,
         "fcf": 3741125120,
         "fcf_score": 15,
@@ -26737,7 +26707,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.78,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 135863248,
         "fcf_score": 15,
@@ -27127,7 +27097,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.67,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 27939876,
         "fcf_score": 15,
@@ -29032,7 +29002,7 @@
       "details": {
         "pb_ratio": 50.79,
         "pb_score": 0,
-        "drop_from_high_pct": -30.9,
+        "drop_from_high_pct": -28.3,
         "drop_score": 8,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -30752,7 +30722,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.4,
+        "analyst_mean": 2.44,
         "analyst_score": 0,
         "fcf": 8845750272,
         "fcf_score": 15,
@@ -33342,7 +33312,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.86,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 61414000,
         "fcf_score": 15,
@@ -33697,7 +33667,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 1.75,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 16940250,
         "fcf_score": 15,
@@ -33759,6 +33729,36 @@
         "debt_to_equity": null,
         "de_score": 0,
         "shareholder_turnover": 0.5,
+        "turnover_score": 0
+      }
+    },
+    {
+      "ticker": "FIZZ",
+      "name": "NATIONAL BEVERAGE CORP",
+      "sector": "Consumer Staples",
+      "score": 30,
+      "price": 34.32,
+      "market_cap": 3212877312,
+      "details": {
+        "pb_ratio": 7.99,
+        "pb_score": 0,
+        "drop_from_high_pct": -15.5,
+        "drop_score": 0,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-07-31",
+            "yoy_growth_pct": 4.8
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": null,
+        "analyst_score": 0,
+        "fcf": 142897872,
+        "fcf_score": 15,
+        "debt_to_equity": 13.8,
+        "de_score": 10,
+        "shareholder_turnover": 0.9,
         "turnover_score": 0
       }
     },
@@ -34087,7 +34087,7 @@
       "details": {
         "pb_ratio": 2.33,
         "pb_score": 0,
-        "drop_from_high_pct": -52.7,
+        "drop_from_high_pct": -51.6,
         "drop_score": 15,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -34242,7 +34242,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.2,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 38279124,
         "fcf_score": 15,
@@ -34697,7 +34697,7 @@
       "details": {
         "pb_ratio": 6.88,
         "pb_score": 0,
-        "drop_from_high_pct": -30.7,
+        "drop_from_high_pct": -30.2,
         "drop_score": 8,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -34997,7 +34997,7 @@
       "details": {
         "pb_ratio": 11.61,
         "pb_score": 0,
-        "drop_from_high_pct": -27.3,
+        "drop_from_high_pct": -25.5,
         "drop_score": 8,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -35257,7 +35257,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.38,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 719145728,
         "fcf_score": 15,
@@ -35282,7 +35282,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.75,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 192568000,
         "fcf_score": 15,
@@ -36267,7 +36267,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.96,
+        "analyst_mean": 2.0,
         "analyst_score": 0,
         "fcf": 8301749760,
         "fcf_score": 15,
@@ -36447,7 +36447,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.55,
+        "analyst_mean": 1.59,
         "analyst_score": 0,
         "fcf": 8672651264,
         "fcf_score": 15,
@@ -37467,7 +37467,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.75,
+        "analyst_mean": 1.79,
         "analyst_score": 0,
         "fcf": 1672625024,
         "fcf_score": 15,
@@ -37888,7 +37888,7 @@
         "fcf_score": 15,
         "debt_to_equity": 111.4,
         "de_score": 3,
-        "shareholder_turnover": 1.3,
+        "shareholder_turnover": 0.8,
         "turnover_score": 0
       }
     },
@@ -38572,7 +38572,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.43,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 2532162560,
         "fcf_score": 15,
@@ -39842,7 +39842,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.82,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 166628128,
         "fcf_score": 15,
@@ -40467,7 +40467,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.33,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 703500032,
         "fcf_score": 15,
@@ -40677,7 +40677,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.25,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": -29495876,
         "fcf_score": 0,
@@ -41052,7 +41052,7 @@
       "details": {
         "pb_ratio": 17.42,
         "pb_score": 0,
-        "drop_from_high_pct": -19.5,
+        "drop_from_high_pct": -16.2,
         "drop_score": 0,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -41877,12 +41877,12 @@
       "details": {
         "pb_ratio": 6.99,
         "pb_score": 0,
-        "drop_from_high_pct": -13.0,
+        "drop_from_high_pct": -12.5,
         "drop_score": 0,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.18,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 123377872,
         "fcf_score": 15,
@@ -42342,7 +42342,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 1.5,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 91311624,
         "fcf_score": 15,
@@ -44837,7 +44837,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.69,
+        "analyst_mean": 1.72,
         "analyst_score": 0,
         "fcf": 5656625152,
         "fcf_score": 15,
@@ -45852,7 +45852,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": null,
+        "analyst_mean": 2.36,
         "analyst_score": 0,
         "fcf": 1347025024,
         "fcf_score": 15,
@@ -47007,7 +47007,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.23,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 293375008,
         "fcf_score": 15,
@@ -47157,7 +47157,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.71,
+        "analyst_mean": 1.65,
         "analyst_score": 0,
         "fcf": 369813632,
         "fcf_score": 15,
@@ -48157,7 +48157,7 @@
       "details": {
         "pb_ratio": 2.36,
         "pb_score": 0,
-        "drop_from_high_pct": -54.1,
+        "drop_from_high_pct": -53.9,
         "drop_score": 15,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -49802,7 +49802,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.06,
+        "analyst_mean": 2.12,
         "analyst_score": 0,
         "fcf": -6491624960,
         "fcf_score": 0,
@@ -50842,7 +50842,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.0,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 114887504,
         "fcf_score": 15,
@@ -52422,7 +52422,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 1.88,
+        "analyst_mean": 1.84,
         "analyst_score": 0,
         "fcf": 193250000,
         "fcf_score": 15,
@@ -54717,7 +54717,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.64,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": -247961744,
         "fcf_score": 0,
@@ -55027,7 +55027,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 1.65,
+        "analyst_mean": 1.68,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -55087,7 +55087,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.83,
+        "analyst_mean": 1.87,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -56107,7 +56107,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.64,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": null,
         "fcf_score": 0,
@@ -56274,7 +56274,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.0,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 12086000,
         "fcf_score": 15,
@@ -56644,7 +56644,7 @@
       "details": {
         "pb_ratio": 0.64,
         "pb_score": 30,
-        "drop_from_high_pct": -89.6,
+        "drop_from_high_pct": -88.9,
         "drop_score": 20,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -56798,36 +56798,6 @@
         "debt_to_equity": 0.7,
         "de_score": 10,
         "shareholder_turnover": 1.4,
-        "turnover_score": 0
-      }
-    },
-    {
-      "ticker": "YELP",
-      "name": "YELP INC",
-      "sector": "Communication",
-      "score": 73,
-      "price": 18.24,
-      "market_cap": 993950400,
-      "details": {
-        "pb_ratio": 1.48,
-        "pb_score": 20,
-        "drop_from_high_pct": -41.4,
-        "drop_score": 15,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-09-30",
-            "yoy_growth_pct": 19.5
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": 3.0,
-        "analyst_score": 8,
-        "fcf": 267520624,
-        "fcf_score": 15,
-        "debt_to_equity": 14.4,
-        "de_score": 10,
-        "shareholder_turnover": 1.5,
         "turnover_score": 0
       }
     },
@@ -57207,6 +57177,31 @@
       }
     },
     {
+      "ticker": "FLO",
+      "name": "FLOWERS FOODS INC",
+      "sector": "Consumer Staples",
+      "score": 71,
+      "price": 5.2,
+      "market_cap": 1102823424,
+      "details": {
+        "pb_ratio": 0.84,
+        "pb_score": 30,
+        "drop_from_high_pct": -57.2,
+        "drop_score": 15,
+        "revenue_growth_quarters": 0,
+        "revenue_growth_detail": [],
+        "revenue_score": 0,
+        "analyst_mean": 3.2,
+        "analyst_score": 8,
+        "fcf": 321740864,
+        "fcf_score": 15,
+        "debt_to_equity": 153.5,
+        "de_score": 0,
+        "shareholder_turnover": 3.1,
+        "turnover_score": 3
+      }
+    },
+    {
       "ticker": "LGIH",
       "name": "LGI HOMES INC",
       "sector": "Consumer Discretionary",
@@ -57456,7 +57451,7 @@
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
         "revenue_score": 0,
-        "analyst_mean": 2.57,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 34977000,
         "fcf_score": 15,
@@ -57947,31 +57942,6 @@
       }
     },
     {
-      "ticker": "LUMN",
-      "name": "LUMEN TECHNOLOGIES INC",
-      "sector": "Communication",
-      "score": 68,
-      "price": 5.225,
-      "market_cap": 5387197952,
-      "details": {
-        "pb_ratio": -3.13,
-        "pb_score": 30,
-        "drop_from_high_pct": -53.8,
-        "drop_score": 15,
-        "revenue_growth_quarters": 0,
-        "revenue_growth_detail": [],
-        "revenue_score": 0,
-        "analyst_mean": 3.1,
-        "analyst_score": 8,
-        "fcf": 2263624960,
-        "fcf_score": 15,
-        "debt_to_equity": null,
-        "de_score": 0,
-        "shareholder_turnover": 1.1,
-        "turnover_score": 0
-      }
-    },
-    {
       "ticker": "BCC",
       "name": "BOISE CASCADE",
       "sector": "Industrials",
@@ -58083,31 +58053,6 @@
         "debt_to_equity": 130.0,
         "de_score": 3,
         "shareholder_turnover": 1.1,
-        "turnover_score": 0
-      }
-    },
-    {
-      "ticker": "FLO",
-      "name": "FLOWERS FOODS INC",
-      "sector": "Consumer Staples",
-      "score": 68,
-      "price": 5.2,
-      "market_cap": 1102823424,
-      "details": {
-        "pb_ratio": 0.84,
-        "pb_score": 30,
-        "drop_from_high_pct": -57.2,
-        "drop_score": 15,
-        "revenue_growth_quarters": 0,
-        "revenue_growth_detail": [],
-        "revenue_score": 0,
-        "analyst_mean": 3.2,
-        "analyst_score": 8,
-        "fcf": 321740864,
-        "fcf_score": 15,
-        "debt_to_equity": 153.5,
-        "de_score": 0,
-        "shareholder_turnover": 2.8,
         "turnover_score": 0
       }
     },
@@ -58506,7 +58451,7 @@
       "details": {
         "pb_ratio": 0.63,
         "pb_score": 30,
-        "drop_from_high_pct": -59.3,
+        "drop_from_high_pct": -59.0,
         "drop_score": 15,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -58556,7 +58501,7 @@
       "details": {
         "pb_ratio": 1.18,
         "pb_score": 20,
-        "drop_from_high_pct": -37.9,
+        "drop_from_high_pct": -35.2,
         "drop_score": 8,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -58641,7 +58586,7 @@
       "details": {
         "pb_ratio": -66.68,
         "pb_score": 30,
-        "drop_from_high_pct": -45.1,
+        "drop_from_high_pct": -44.6,
         "drop_score": 15,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -58897,6 +58842,36 @@
       }
     },
     {
+      "ticker": "YELP",
+      "name": "YELP INC",
+      "sector": "Communication",
+      "score": 65,
+      "price": 18.24,
+      "market_cap": 993950400,
+      "details": {
+        "pb_ratio": 1.48,
+        "pb_score": 20,
+        "drop_from_high_pct": -41.4,
+        "drop_score": 15,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-09-30",
+            "yoy_growth_pct": 19.5
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": null,
+        "analyst_score": 0,
+        "fcf": 267520624,
+        "fcf_score": 15,
+        "debt_to_equity": 14.4,
+        "de_score": 10,
+        "shareholder_turnover": 1.5,
+        "turnover_score": 0
+      }
+    },
+    {
       "ticker": "BRBR",
       "name": "BELLRING BRANDS INC",
       "sector": "Consumer Staples",
@@ -58906,7 +58881,7 @@
       "details": {
         "pb_ratio": -4.84,
         "pb_score": 30,
-        "drop_from_high_pct": -41.7,
+        "drop_from_high_pct": -41.2,
         "drop_score": 15,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -59001,8 +58976,8 @@
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
           {
-            "quarter": "2026-06-30",
-            "yoy_growth_pct": 20.6
+            "quarter": "2026-09-30",
+            "yoy_growth_pct": 17.0
           }
         ],
         "revenue_score": 5,
@@ -59913,7 +59888,7 @@
         "revenue_score": 5,
         "analyst_mean": 2.0,
         "analyst_score": 0,
-        "fcf": 918625024,
+        "fcf": 935500032,
         "fcf_score": 15,
         "debt_to_equity": 58.5,
         "de_score": 6,
@@ -60261,7 +60236,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.5,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 97817376,
         "fcf_score": 15,
@@ -60563,6 +60538,31 @@
         "debt_to_equity": 3.0,
         "de_score": 10,
         "shareholder_turnover": 1.6,
+        "turnover_score": 0
+      }
+    },
+    {
+      "ticker": "LUMN",
+      "name": "LUMEN TECHNOLOGIES INC",
+      "sector": "Communication",
+      "score": 60,
+      "price": 5.225,
+      "market_cap": 5387197952,
+      "details": {
+        "pb_ratio": -3.13,
+        "pb_score": 30,
+        "drop_from_high_pct": -53.8,
+        "drop_score": 15,
+        "revenue_growth_quarters": 0,
+        "revenue_growth_detail": [],
+        "revenue_score": 0,
+        "analyst_mean": null,
+        "analyst_score": 0,
+        "fcf": 2263624960,
+        "fcf_score": 15,
+        "debt_to_equity": null,
+        "de_score": 0,
+        "shareholder_turnover": 1.1,
         "turnover_score": 0
       }
     },
@@ -61251,7 +61251,7 @@
       "details": {
         "pb_ratio": 0.83,
         "pb_score": 30,
-        "drop_from_high_pct": -27.6,
+        "drop_from_high_pct": -27.3,
         "drop_score": 8,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -62596,7 +62596,7 @@
       "details": {
         "pb_ratio": 0.73,
         "pb_score": 30,
-        "drop_from_high_pct": -11.1,
+        "drop_from_high_pct": -10.3,
         "drop_score": 0,
         "revenue_growth_quarters": 1,
         "revenue_growth_detail": [
@@ -62606,7 +62606,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 2.2,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 1778249984,
         "fcf_score": 15,
@@ -62777,7 +62777,7 @@
         "fcf_score": 15,
         "debt_to_equity": 143.0,
         "de_score": 3,
-        "shareholder_turnover": 3.1,
+        "shareholder_turnover": 4.3,
         "turnover_score": 3
       }
     },
@@ -63471,7 +63471,7 @@
       "details": {
         "pb_ratio": 0.98,
         "pb_score": 30,
-        "drop_from_high_pct": -15.0,
+        "drop_from_high_pct": -14.5,
         "drop_score": 0,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -63593,7 +63593,7 @@
           }
         ],
         "revenue_score": 5,
-        "analyst_mean": 1.0,
+        "analyst_mean": null,
         "analyst_score": 0,
         "fcf": 12086000,
         "fcf_score": 15,
@@ -63963,7 +63963,7 @@
       "details": {
         "pb_ratio": 0.64,
         "pb_score": 30,
-        "drop_from_high_pct": -89.6,
+        "drop_from_high_pct": -88.9,
         "drop_score": 20,
         "revenue_growth_quarters": 0,
         "revenue_growth_detail": [],
@@ -64115,36 +64115,6 @@
         "debt_to_equity": 0.7,
         "de_score": 10,
         "shareholder_turnover": 1.4,
-        "turnover_score": 0
-      }
-    },
-    {
-      "ticker": "YELP",
-      "name": "YELP INC",
-      "sector": "Communication",
-      "score": 73,
-      "price": 18.24,
-      "market_cap": 993950400,
-      "details": {
-        "pb_ratio": 1.48,
-        "pb_score": 20,
-        "drop_from_high_pct": -41.4,
-        "drop_score": 15,
-        "revenue_growth_quarters": 1,
-        "revenue_growth_detail": [
-          {
-            "quarter": "2026-09-30",
-            "yoy_growth_pct": 19.5
-          }
-        ],
-        "revenue_score": 5,
-        "analyst_mean": 3.0,
-        "analyst_score": 8,
-        "fcf": 267520624,
-        "fcf_score": 15,
-        "debt_to_equity": 14.4,
-        "de_score": 10,
-        "shareholder_turnover": 1.5,
         "turnover_score": 0
       }
     },
@@ -64370,6 +64340,36 @@
         "debt_to_equity": 127.9,
         "de_score": 3,
         "shareholder_turnover": 1.6,
+        "turnover_score": 0
+      }
+    },
+    {
+      "ticker": "PBF",
+      "name": "PBF ENERGY INC CLASS A",
+      "sector": "Energy",
+      "score": 72,
+      "price": 60.92,
+      "market_cap": 7391127040,
+      "details": {
+        "pb_ratio": 0.93,
+        "pb_score": 30,
+        "drop_from_high_pct": -34.1,
+        "drop_score": 8,
+        "revenue_growth_quarters": 1,
+        "revenue_growth_detail": [
+          {
+            "quarter": "2026-09-30",
+            "yoy_growth_pct": 31.5
+          }
+        ],
+        "revenue_score": 5,
+        "analyst_mean": 3.18,
+        "analyst_score": 8,
+        "fcf": 1743037440,
+        "fcf_score": 15,
+        "debt_to_equity": 33.5,
+        "de_score": 6,
+        "shareholder_turnover": 1.5,
         "turnover_score": 0
       }
     }
